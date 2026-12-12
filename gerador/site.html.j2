@@ -128,7 +128,7 @@
   <div class="wrap">
     <div class="sec-head"><h2>{{ d.servicos_titulo }}</h2><p>{{ d.servicos_texto }}</p></div>
     <div class="b-menu">
-      {% for s in d.servicos %}<div class="b-item"><h3>{{ s.nome }}</h3><span class="dots"></span><span class="price">{{ s.preco }}</span>{% if s.texto %}<p>{{ s.texto }}</p>{% endif %}</div>{% endfor %}
+      {% for s in d.servicos %}<div class="b-item"><h3>{{ s.nome }}</h3>{% if s.preco %}<span class="dots"></span><span class="price">{{ s.preco }}</span>{% endif %}{% if s.texto %}<p>{{ s.texto }}</p>{% endif %}</div>{% endfor %}
     </div>
   </div>
 </section>

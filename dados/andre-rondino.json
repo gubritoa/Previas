@@ -1,0 +1,37 @@
+{
+  "slug": "andre-rondino", "tipo": "odonto", "previa": true,
+  "nome": "Dr. André Rondino", "marca_sub": "Cirurgia oral e implantes", "seo_titulo": "Dentista no Cambuí, Campinas: sisos, implantes e cirurgia",
+  "whatsapp": "19998056070", "telefone": "(19) 99805-6070", "instagram": "",
+  "wa_msg": "agendar uma avaliação.", "cta": "Agendar avaliação", "cta_curto": "Agendar",
+  "menu": [["servicos","Tratamentos"],["sobre","Sobre"],["consulta","Primeira consulta"],["contato","Contato"]],
+  "google_nota": "5,0", "google_avaliacoes": "292", "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJ4f-0SJLPyJQRSZKpFsPflts",
+  "fatos": [],
+  "selo_texto": "CAMBUÍ  ·  CAMPINAS  ·  ODONTOLOGIA  ·", "selo_letra": "AR",
+  "hero": {"titulo": "Siso, implante e cirurgia oral com calma e segurança.", "texto": "Atendimento atencioso, explicação clara de cada etapa e acompanhamento do agendamento ao pós-operatório, no Cambuí.", "img": "photo-1758600588701-3aa5bb5d4e18", "alt": "Mulher sorrindo"},
+  "servicos_titulo": "Tratamentos", "servicos_texto": "Cada caso começa por uma avaliação, com exame e planejamento explicados em detalhes.",
+  "servicos": [
+    {"nome": "Extração de sisos", "texto": "Planejamento cuidadoso e orientação completa para a recuperação.", "img": "photo-1606811971618-4486d14f3f99"},
+    {"nome": "Implantes dentários", "texto": "Reposição de dentes perdidos com planejamento individual.", "img": "photo-1644335326474-544fbcf8855f"},
+    {"nome": "Cirurgia oral", "texto": "Procedimentos cirúrgicos com segurança e acompanhamento próximo.", "img": "photo-1677026010083-78ec7f1b84ed"},
+    {"nome": "Avaliação e check-up", "texto": "Diagnóstico completo e um plano de tratamento por escrito.", "img": "photo-1611690061822-b707a67bfebb"}
+  ],
+  "sobre": {"titulo": "Um dentista que explica antes de tratar.", "texto": ["Muita gente chega ao consultório com medo de tirar o siso ou de fazer um implante. Por isso, cada etapa é explicada com calma, do diagnóstico ao pós-operatório.", "A equipe acompanha você desde a recepção e o agendamento até o último retorno, para que você se sinta acolhido e seguro."], "img": "photo-1673865641073-4479f93a7776", "alt": "Profissional de odontologia", "nome": "Dr. André Rondino", "cargo": "Cirurgião-dentista"},
+  "passos_titulo": "Como é a primeira consulta", "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+  "passos": [
+    {"titulo": "Agendamento pelo WhatsApp", "texto": "Nossa equipe encontra o melhor dia e horário para você."},
+    {"titulo": "Avaliação", "texto": "Exame, conversa sem pressa e, se necessário, pedido de exames de imagem."},
+    {"titulo": "Plano de tratamento", "texto": "Você recebe as opções, os prazos e as orientações por escrito."}
+  ],
+  "galeria_titulo": "O consultório", "galeria_texto": "Bem localizado no Cambuí, com estacionamento conveniado próximo.",
+  "galeria": ["photo-1781513144825-aa1e284c5950", "photo-1731514721772-329626f84c8b", "photo-1665231795856-769fb08a90bc"],
+  "faq": [
+    ["Preciso tirar todos os sisos de uma vez?", "Depende do caso. Na avaliação o dentista explica as opções e o que é mais indicado para você."],
+    ["Como é a recuperação depois da cirurgia?", "Você recebe todas as orientações por escrito e tem acompanhamento da equipe no pós-operatório."],
+    ["Tem estacionamento?", "Sim, há estacionamento conveniado próximo ao consultório."],
+    ["Quais formas de pagamento vocês aceitam?", "Consulte as condições com a nossa equipe pelo WhatsApp."]
+  ],
+  "endereco": "Rua dos Alecrins, 282, Cambuí, Campinas, SP",
+  "horarios": [["Segunda a sexta","8h às 18h"]],
+  "cta_final": {"titulo": "Tire suas dúvidas antes de decidir.", "texto": "Agende uma avaliação pelo WhatsApp.", "img": "photo-1567516364473-233c4b6fcfbe"},
+  "responsavel_tecnico": "Dr. André Rondino, CRO-SP (número a confirmar)"
+}

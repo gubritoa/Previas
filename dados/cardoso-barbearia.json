@@ -1,0 +1,30 @@
+{
+  "slug": "cardoso-barbearia", "tipo": "barbearia", "previa": true,
+  "nome": "Cardoso Barbearia", "marca_sub": "Vila Costa e Silva, Campinas", "seo_titulo": "Barbearia na Vila Costa e Silva, Campinas",
+  "whatsapp": "19995524377", "telefone": "(19) 99552-4377", "instagram": "",
+  "wa_msg": "agendar um horário.", "cta": "Agendar horário", "cta_curto": "Agendar",
+  "menu": [["servicos","Serviços"],["sobre","A casa"],["espaco","Ambiente"],["contato","Contato"]],
+  "google_nota": "5,0", "google_avaliacoes": "277", "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJu_uV4mLGyJQRcrpDyojvNvg",
+  "hero": {"titulo": "Corte de respeito, para a família toda.", "texto": "Do primeiro corte do seu filho à sua barba de sempre, com atendimento atencioso e um ambiente que dá gosto de voltar.", "img": "photo-1503951914875-452162b0f3f1", "alt": "Cliente na cadeira da barbearia"},
+  "servicos_titulo": "Serviços", "servicos_texto": "Agende pelo WhatsApp e garanta o seu horário.",
+  "servicos": [
+    {"nome": "Corte masculino", "texto": "Na tesoura ou na máquina, com acabamento caprichado."},
+    {"nome": "Barba", "texto": "Desenho, toalha quente e acabamento na navalha."},
+    {"nome": "Corte e barba", "texto": "O combo completo."},
+    {"nome": "Corte infantil", "texto": "Paciência e cuidado com os pequenos."},
+    {"nome": "Degradê", "texto": "Do low ao high fade, bem marcado."},
+    {"nome": "Sobrancelha", "texto": "Alinhamento rápido para fechar o visual."}
+  ],
+  "sobre": {"titulo": "Uma barbearia de bairro, do jeito que deve ser.", "texto": ["Na Cardoso Barbearia você é recebido pelo nome. A equipe trabalha com capricho em cada corte, e muitos clientes trazem os filhos junto.", "Ambiente acolhedor, profissionais atenciosos e o cuidado de quem faz o que gosta."], "img": "photo-1657105052497-f996284ffff8", "alt": "Barbeiro aparando o cabelo de um cliente"},
+  "diferenciais": ["Atendimento para adultos e crianças", "Horário marcado pelo WhatsApp", "Aberto até as 20h de terça a sexta"],
+  "galeria_titulo": "A casa", "galeria_texto": "Um espaço confortável para relaxar enquanto cuidamos do seu visual.",
+  "galeria": ["photo-1585747860715-2ba37e788b70", "photo-1621605815971-fbc98d665033", "photo-1773904215697-e6c21fc27ac2", "photo-1605497788044-5a32c7078486"],
+  "faq": [
+    ["Preciso agendar?", "Recomendamos agendar pelo WhatsApp para garantir o seu horário."],
+    ["Atendem crianças?", "Sim! Muitas famílias trazem os filhos para cortar com a gente."],
+    ["Quais formas de pagamento vocês aceitam?", "Consulte pelo WhatsApp."]
+  ],
+  "endereco": "Rua dos Jamaris, 156, Vila Costa e Silva, Campinas, SP",
+  "horarios": [["Terça a sexta","9h às 20h"],["Sábado","9h às 18h"]],
+  "cta_final": {"titulo": "Sua cadeira está esperando."}
+}
