@@ -1,37 +1,137 @@
 {
-  "slug": "her-clinic", "tipo": "estetica", "previa": true,
-  "nome": "Her Clinic", "marca_sub": "Micropigmentação e estética", "seo_titulo": "Micropigmentação e estética no Cambuí, Campinas",
-  "whatsapp": "19991358555", "telefone": "(19) 99135-8555", "instagram": "",
-  "wa_msg": "agendar um horário.", "cta": "Agendar pelo WhatsApp", "cta_curto": "Agendar",
-  "menu": [["servicos","Serviços"],["sobre","A clínica"],["consulta","Como agendar"],["contato","Contato"]],
-  "google_nota": "5,0", "google_avaliacoes": "312", "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJR4UUUWTPyJQRvEiQ_c4Wi94",
-  "fatos": [],
-  "selo_texto": "CAMBUÍ  ·  CAMPINAS  ·  HER CLINIC  ·", "selo_letra": "H",
-  "hero": {"titulo": "Sobrancelhas e pele, com o cuidado que você merece.", "texto": "Micropigmentação, design de sobrancelhas e tratamentos estéticos em um espaço pensado para você se sentir bem do começo ao fim, no coração do Cambuí.", "img": "photo-1713207524097-596f3c17afc3", "alt": "Mulher de pele natural sobre fundo bege"},
-  "servicos_titulo": "Serviços", "servicos_texto": "Cada atendimento começa entendendo o seu rosto, o seu estilo e o resultado que você procura.",
-  "servicos": [
-    {"nome": "Design de sobrancelhas", "texto": "Desenho personalizado, pensado para o formato do seu rosto.", "img": "photo-1570172619644-dfd03ed5d881"},
-    {"nome": "Micropigmentação", "texto": "Sobrancelhas preenchidas e naturais, com técnica e pigmentos de qualidade.", "img": "photo-1655026392641-bf283a5f12d4"},
-    {"nome": "Estética facial", "texto": "Limpeza de pele e tratamentos para uma pele bonita e saudável.", "img": "photo-1761718209708-9ab9ba1c7252"},
-    {"nome": "Cuidados corporais", "texto": "Protocolos indicados em avaliação, no seu tempo.", "img": "photo-1700760933574-9f0f4ea9aa3b"}
+ "slug": "her-clinic",
+ "tipo": "estetica",
+ "previa": true,
+ "nome": "Her Clinic",
+ "marca_sub": "Micropigmentação e estética",
+ "seo_titulo": "Micropigmentação e estética no Cambuí, Campinas",
+ "whatsapp": "19991358555",
+ "telefone": "(19) 99135-8555",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar pelo WhatsApp",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
   ],
-  "sobre": {"titulo": "Um espaço lindo, uma equipe que cuida de cada detalhe.", "texto": ["A Her Clinic nasceu para ser mais que uma clínica de estética: um lugar onde você é recebida com atenção, conforto e uma xícara de café enquanto espera.", "Nossa equipe trabalha com higiene rigorosa, técnicas atualizadas e escuta de verdade, para que o resultado seja a sua cara."], "img": "photo-1781888678827-401a5a11516a", "alt": "Profissional da clínica sorrindo", "nome": "Equipe Her Clinic", "cargo": "Micropigmentação e estética, Cambuí"},
-  "passos_titulo": "Como agendar", "passos_texto": "Do primeiro contato ao seu horário, em três passos.",
-  "passos": [
-    {"titulo": "Chame no WhatsApp", "texto": "Conte qual serviço procura e tire suas dúvidas com a nossa equipe."},
-    {"titulo": "Escolha o horário", "texto": "Atendemos de segunda a sexta até as 20h e aos sábados pela manhã."},
-    {"titulo": "Venha se cuidar", "texto": "Chegue alguns minutos antes e aproveite o nosso cantinho do café."}
+  [
+   "sobre",
+   "A clínica"
   ],
-  "galeria_titulo": "O nosso espaço", "galeria_texto": "Ambiente acolhedor e impecável, do atendimento ao café.",
-  "galeria": ["photo-1781513144825-aa1e284c5950", "photo-1762625570087-6d98fca29531", "photo-1759262151080-e05ba1c6294f"],
-  "faq": [
-    ["Quanto tempo dura a micropigmentação?", "A duração varia conforme a pele e os cuidados após o procedimento. Na avaliação explicamos tudo, inclusive quando fazer o retoque."],
-    ["Preciso agendar?", "Sim, trabalhamos com hora marcada. É só chamar no WhatsApp."],
-    ["Quais formas de pagamento vocês aceitam?", "Consulte as condições com a nossa equipe pelo WhatsApp."],
-    ["Onde estacionar?", "Estamos na Av. Coronel Silva Telles, no Cambuí. Pergunte à equipe sobre as opções próximas."]
+  [
+   "consulta",
+   "Como agendar"
   ],
-  "endereco": "Av. Cel. Silva Telles, 903, Cambuí, Campinas, SP",
-  "horarios": [["Segunda a sexta","9h às 20h"],["Sábado","9h às 12h30"]],
-  "cta_final": {"titulo": "O seu horário está esperando.", "texto": "Fale com a nossa equipe e agende pelo WhatsApp.", "img": "photo-1648775507324-b48dd3791fa5"},
-  "responsavel_tecnico": ""
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "312",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJR4UUUWTPyJQRvEiQ_c4Wi94",
+ "fatos": [],
+ "selo_texto": "CAMBUÍ  ·  CAMPINAS  ·  HER CLINIC  ·",
+ "selo_letra": "H",
+ "hero": {
+  "titulo": "Sobrancelhas e pele, com o cuidado que você merece.",
+  "texto": "Micropigmentação, design de sobrancelhas e tratamentos estéticos em um espaço pensado para você se sentir bem do começo ao fim, no coração do Cambuí.",
+  "img": "photo-1713207524097-596f3c17afc3",
+  "alt": "Mulher de pele natural sobre fundo bege"
+ },
+ "servicos_titulo": "Serviços",
+ "servicos_texto": "Cada atendimento começa entendendo o seu rosto, o seu estilo e o resultado que você procura.",
+ "servicos": [
+  {
+   "nome": "Design de sobrancelhas",
+   "texto": "Desenho personalizado, pensado para o formato do seu rosto.",
+   "img": "photo-1570172619644-dfd03ed5d881"
+  },
+  {
+   "nome": "Micropigmentação",
+   "texto": "Sobrancelhas preenchidas e naturais, com técnica e pigmentos de qualidade.",
+   "img": "photo-1655026392641-bf283a5f12d4"
+  },
+  {
+   "nome": "Estética facial",
+   "texto": "Limpeza de pele e tratamentos para uma pele bonita e saudável.",
+   "img": "photo-1761718209708-9ab9ba1c7252"
+  },
+  {
+   "nome": "Cuidados corporais",
+   "texto": "Protocolos indicados em avaliação, no seu tempo.",
+   "img": "photo-1700760933574-9f0f4ea9aa3b"
+  }
+ ],
+ "sobre": {
+  "titulo": "Um espaço lindo, uma equipe que cuida de cada detalhe.",
+  "texto": [
+   "A Her Clinic nasceu para ser mais que uma clínica de estética: um lugar onde você é recebida com atenção, conforto e uma xícara de café enquanto espera.",
+   "Nossa equipe trabalha com higiene rigorosa, técnicas atualizadas e escuta de verdade, para que o resultado seja a sua cara."
+  ],
+  "img": "photo-1762625570087-6d98fca29531",
+  "alt": "Sala de espera de uma clínica de estética",
+  "nome": "Equipe Her Clinic",
+  "cargo": "Micropigmentação e estética, Cambuí"
+ },
+ "passos_titulo": "Como agendar",
+ "passos_texto": "Do primeiro contato ao seu horário, em três passos.",
+ "passos": [
+  {
+   "titulo": "Chame no WhatsApp",
+   "texto": "Conte qual serviço procura e tire suas dúvidas com a nossa equipe."
+  },
+  {
+   "titulo": "Escolha o horário",
+   "texto": "Atendemos de segunda a sexta até as 20h e aos sábados pela manhã."
+  },
+  {
+   "titulo": "Venha se cuidar",
+   "texto": "Chegue alguns minutos antes e aproveite o nosso cantinho do café."
+  }
+ ],
+ "galeria_titulo": "O nosso espaço",
+ "galeria_texto": "Ambiente acolhedor e impecável, do atendimento ao café.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1648775507324-b48dd3791fa5",
+  "photo-1759262151080-e05ba1c6294f"
+ ],
+ "faq": [
+  [
+   "Quanto tempo dura a micropigmentação?",
+   "A duração varia conforme a pele e os cuidados após o procedimento. Na avaliação explicamos tudo, inclusive quando fazer o retoque."
+  ],
+  [
+   "Preciso agendar?",
+   "Sim, trabalhamos com hora marcada. É só chamar no WhatsApp."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições com a nossa equipe pelo WhatsApp."
+  ],
+  [
+   "Onde estacionar?",
+   "Estamos na Av. Coronel Silva Telles, no Cambuí. Pergunte à equipe sobre as opções próximas."
+  ]
+ ],
+ "endereco": "Av. Cel. Silva Telles, 903, Cambuí, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "9h às 20h"
+  ],
+  [
+   "Sábado",
+   "9h às 12h30"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "O seu horário está esperando.",
+  "texto": "Fale com a nossa equipe e agende pelo WhatsApp.",
+  "img": "photo-1648775507324-b48dd3791fa5"
+ },
+ "responsavel_tecnico": ""
 }
