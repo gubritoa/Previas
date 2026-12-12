@@ -1,12 +1,12 @@
 /* ===== Modelo Clínica (estética e odontologia) ===== */
 .t-estetica{--bg:#F6F1EE;--surface:#EFE6E1;--ink:#2E2420;--muted:#76675F;--accent:#8C6656;--accent-2:#6E4E41;--on-accent:#FBF7F4;--line:#E2D6CF;--line-strong:#C9B7AD;--ph:#E4D7CF;--band:#3B2D27;--on-band:#F3EAE4}
 .t-odonto{--bg:#F3F5F3;--surface:#E5ECE8;--ink:#1D2A28;--muted:#5E6E6A;--accent:#2F5D57;--accent-2:#234843;--on-accent:#F4F8F6;--line:#D6E0DB;--line-strong:#B4C5BE;--ph:#D3DFD9;--band:#1F3331;--on-band:#E9F1ED}
-.t-estetica,.t-odonto{--f-display:"Cormorant Garamond",Georgia,serif;--f-body:"Jost",system-ui,sans-serif;--w-display:300;--w-body:400;--ls-display:-0.015em;--r-img:28px}
+.t-estetica,.t-odonto{--f-display:"EB Garamond",Georgia,serif;--f-body:"Jost",system-ui,sans-serif;--w-display:400;--w-body:400;--ls-display:-0.02em;--r-img:28px}
 
 /* Hero com arco */
 .c-hero{padding:clamp(40px,6vw,80px) 0 clamp(64px,8vw,104px)}
 .c-hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,96px);align-items:center}
-.c-hero h1{font-size:clamp(50px,7.4vw,104px)}
+.c-hero h1{font-size:clamp(44px,6.2vw,88px)}
 .c-hero .lead{font-size:19px;color:var(--muted);max-width:44ch;margin:28px 0 36px}
 .c-hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
 .c-proof{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
