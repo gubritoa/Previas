@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ d.nome }}{% if d.seo_titulo %} | {{ d.seo_titulo }}{% endif %}</title>
+<meta name="description" content="{{ d.hero.texto }}">
+{% if preview %}<meta name="robots" content="noindex,nofollow">{% endif %}
+<meta property="og:title" content="{{ d.nome }}">
+<meta property="og:description" content="{{ d.hero.texto }}">
+<meta property="og:image" content="{{ img(d.hero.img, 1200) }}">
+<link rel="preload" href="{{ root }}assets/fonts.css" as="style">
+<link rel="stylesheet" href="{{ root }}assets/fonts.css">
+<link rel="stylesheet" href="{{ root }}assets/base.css">
+<link rel="stylesheet" href="{{ root }}assets/{{ familia }}.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+</head>
+<body class="t-{{ d.tipo }}">
+{% set wa = "https://wa.me/55" ~ d.whatsapp ~ "?text=" ~ (("Olá! Vim pelo site e gostaria de " ~ d.wa_msg)|urlencode) %}
+{% set wa_icon %}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>{% endset %}
+
+{% if preview %}<div class="preview-bar">Prévia de demonstração feita para {{ d.nome }} por {{ agencia }}. Fotos ilustrativas; textos podem ser ajustados.</div>{% endif %}
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><b>{{ d.nome }}</b>{% if d.marca_sub %}<small>{{ d.marca_sub }}</small>{% endif %}</a>
+    <nav class="nav" aria-label="Seções">
+      {% for href, label in d.menu %}<a href="#{{ href }}">{{ label }}</a>{% endfor %}
+    </nav>
+    <a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}<span>{{ d.cta_curto }}</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+{# ================= CLÍNICAS ================= #}
+{% if familia == "clinica" %}
+<section class="c-hero">
+  <div class="wrap">
+    <div class="hero-anim">
+      <h1>{{ d.hero.titulo }}</h1>
+      <p class="lead">{{ d.hero.texto }}</p>
+      <div class="ctas">
+        <a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a>
+        <a class="btn ghost" href="#servicos">Ver tratamentos</a>
+      </div>
+      <div class="c-proof">
+        {% if d.google_nota %}<div><strong>{{ d.google_nota }}</strong>nota no Google</div>{% endif %}
+        {% if d.google_avaliacoes %}<div><strong>{{ d.google_avaliacoes }}</strong>avaliações de pacientes</div>{% endif %}
+        {% for v, l in d.fatos %}<div><strong>{{ v }}</strong>{{ l }}</div>{% endfor %}
+      </div>
+    </div>
+    <div class="c-arch">
+      <div class="frame ph"><img src="{{ img(d.hero.img, 1000) }}" alt="{{ d.hero.alt }}" fetchpriority="high"></div>
+      <div class="c-seal" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">{{ d.selo_texto }}</textPath></text></svg>
+        <b>{{ d.selo_letra }}</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="c-services" id="servicos">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.servicos_titulo }}</h2><p>{{ d.servicos_texto }}</p></div>
+    <div class="c-svc-row">
+      {% for s in d.servicos %}
+      <article class="c-svc"><div class="img ph"><img src="{{ img(s.img, 700) }}" alt="{{ s.nome }}" loading="lazy"></div><h3>{{ s.nome }}</h3><p>{{ s.texto }}</p></article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="c-about" id="sobre">
+  <div class="wrap">
+    <div class="img ph"><img src="{{ img(d.sobre.img, 900) }}" alt="{{ d.sobre.alt }}" loading="lazy"></div>
+    <div>
+      <h2>{{ d.sobre.titulo }}</h2>
+      {% for p in d.sobre.texto %}<p>{{ p }}</p>{% endfor %}
+      <div class="c-sign"><b>{{ d.sobre.nome }}</b><span>{{ d.sobre.cargo }}</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="c-steps" id="consulta">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.passos_titulo }}</h2><p>{{ d.passos_texto }}</p></div>
+    <ol>{% for p in d.passos %}<li><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></li>{% endfor %}</ol>
+  </div>
+</section>
+
+<section id="espaco">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.galeria_titulo }}</h2><p>{{ d.galeria_texto }}</p></div>
+    <div class="c-gallery">{% for g in d.galeria[:3] %}<figure class="ph"><img src="{{ img(g, 1100 if loop.first else 700) }}" alt="Ambiente da {{ d.nome }}" loading="lazy"></figure>{% endfor %}</div>
+  </div>
+</section>
+
+{% if d.google_nota %}
+<section class="c-reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="score">{{ d.google_nota }}</div>
+    <div class="stars" aria-hidden="true">★★★★★</div>
+    <p>Nota média de {{ d.google_avaliacoes }} avaliações de pacientes no Google.</p>
+    {% if d.google_url %}<a class="btn ghost" href="{{ d.google_url }}" target="_blank" rel="noopener">Ler as avaliações no Google</a>{% endif %}
+  </div>
+</section>
+{% endif %}
+{% endif %}
+
+{# ================= BARBEARIA ================= #}
+{% if familia == "barbearia" %}
+<section class="b-hero">
+  <img src="{{ img(d.hero.img, 1800) }}" alt="{{ d.hero.alt }}" fetchpriority="high">
+  <div class="wrap">
+    <div class="hero-anim">
+      <h1>{{ d.hero.titulo }}</h1>
+      <p class="lead">{{ d.hero.texto }}</p>
+      <div class="ctas"><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a><a class="btn ghost" href="#servicos">Ver serviços e preços</a></div>
+    </div>
+    <div class="b-card">
+      {% if d.google_nota %}<strong>{{ d.google_nota }}</strong>no Google, com {{ d.google_avaliacoes }} avaliações{% endif %}
+      {% for dia, h in d.horarios %}<div class="row"><span>{{ dia }}</span><span>{{ h }}</span></div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.servicos_titulo }}</h2><p>{{ d.servicos_texto }}</p></div>
+    <div class="b-menu">
+      {% for s in d.servicos %}<div class="b-item"><h3>{{ s.nome }}</h3><span class="dots"></span><span class="price">{{ s.preco }}</span>{% if s.texto %}<p>{{ s.texto }}</p>{% endif %}</div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="b-split" id="sobre">
+  <div class="wrap">
+    <div class="img ph"><img src="{{ img(d.sobre.img, 1000) }}" alt="{{ d.sobre.alt }}" loading="lazy"></div>
+    <div>
+      <h2>{{ d.sobre.titulo }}</h2>
+      {% for p in d.sobre.texto %}<p>{{ p }}</p>{% endfor %}
+      <ul>{% for item in d.diferenciais %}<li>{{ item }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section id="espaco">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.galeria_titulo }}</h2><p>{{ d.galeria_texto }}</p></div>
+    <div class="b-strip" style="padding-bottom:36px">{% for g in d.galeria[:4] %}<figure class="ph"><img src="{{ img(g, 600) }}" alt="Ambiente da {{ d.nome }}" loading="lazy"></figure>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+
+{# ================= MARCENARIA ================= #}
+{% if familia == "marcenaria" %}
+<section class="m-hero">
+  <img src="{{ img(d.hero.img, 2000) }}" alt="{{ d.hero.alt }}" fetchpriority="high">
+  <div class="wrap">
+    <h1 class="hero-anim"><span style="display:block">{{ d.hero.titulo }}</span></h1>
+    <div class="bottom"><p class="lead">{{ d.hero.texto }}</p><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap m-intro-wrap">
+    <p class="m-intro">{{ d.sobre.titulo }}</p>
+    <div>{% for p in d.sobre.texto %}<p>{{ p }}</p>{% endfor %}</div>
+  </div>
+</section>
+
+<section id="projetos" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.galeria_titulo }}</h2><p>{{ d.galeria_texto }}</p></div>
+    <div class="m-grid">{% for p in d.projetos[:5] %}<figure class="ph"><img src="{{ img(p.img, 1400 if loop.first else 700) }}" alt="{{ p.nome }}" loading="lazy"><figcaption><b>{{ p.nome }}</b>{{ p.local }}</figcaption></figure>{% endfor %}</div>
+  </div>
+</section>
+
+<section class="m-process" id="processo">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.passos_titulo }}</h2><p>{{ d.passos_texto }}</p></div>
+    <ol>{% for p in d.passos %}<li><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></li>{% endfor %}</ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap m-materials">
+    <div class="img ph"><img src="{{ img(d.materiais.img, 1000) }}" alt="Detalhe de acabamento em madeira" loading="lazy"></div>
+    <div><h2>{{ d.materiais.titulo }}</h2><p style="color:var(--muted)">{{ d.materiais.texto }}</p>
+      <dl>{% for n, t in d.materiais.itens %}<dt>{{ n }}</dt><dd>{{ t }}</dd>{% endfor %}</dl></div>
+  </div>
+</section>
+{% endif %}
+
+{# ================= COMUM ================= #}
+<section id="duvidas" {% if familia != "clinica" %}style="background:var(--surface)"{% endif %}>
+  <div class="wrap">
+    <div class="sec-head"><h2>Perguntas frequentes</h2></div>
+    <div class="faq">{% for q, a in d.faq %}<details><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap local">
+    <div>
+      <div class="sec-head" style="margin-bottom:36px"><h2>Como chegar</h2></div>
+      <dl>
+        <div><dt>Endereço</dt><dd>{{ d.endereco }}</dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="{{ wa }}" target="_blank" rel="noopener">{{ d.telefone }}</a></dd></div>
+        <div><dt>Horário</dt><dd class="hours">{% for dia, h in d.horarios %}<span>{{ dia }}</span><span>{{ h }}</span>{% endfor %}</dd></div>
+        {% if d.instagram %}<div><dt>Instagram</dt><dd><a href="https://instagram.com/{{ d.instagram }}" target="_blank" rel="noopener">@{{ d.instagram }}</a></dd></div>{% endif %}
+      </dl>
+    </div>
+    <iframe class="map ph" title="Mapa de localização" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{ d.endereco|urlencode }}&output=embed"></iframe>
+  </div>
+</section>
+
+{% if familia == "clinica" %}
+<section class="c-cta"><img src="{{ img(d.cta_final.img, 1800) }}" alt="" loading="lazy"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><p>{{ d.cta_final.texto }}</p><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
+{% elif familia == "barbearia" %}
+<section class="b-cta"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
+{% else %}
+<section class="m-cta"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
+{% endif %}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div><b style="color:var(--ink)">{{ d.nome }}</b><br>{{ d.endereco }}</div>
+    <div class="legal">{% if d.responsavel_tecnico %}Responsável técnico: {{ d.responsavel_tecnico }}<br>{% endif %}© {{ ano }} {{ d.nome }}. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="{{ wa }}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{{ wa_icon }}</a>
+</body>
+</html>

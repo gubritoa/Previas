@@ -1,0 +1,37 @@
+{
+  "slug": "odonto", "pasta": "modelos", "tipo": "odonto", "previa": true,
+  "nome": "Odonto Ipê", "marca_sub": "Odontologia integrada", "seo_titulo": "Dentista em Campinas",
+  "whatsapp": "19900000000", "telefone": "(19) 90000-0000", "instagram": "odontoipe",
+  "wa_msg": "agendar uma consulta.", "cta": "Agendar consulta", "cta_curto": "Agendar",
+  "menu": [["servicos","Tratamentos"],["sobre","Equipe"],["consulta","Primeira consulta"],["contato","Contato"]],
+  "google_nota": "4,8", "google_avaliacoes": "156", "google_url": "",
+  "fatos": [["8","especialidades no mesmo lugar"]],
+  "selo_texto": "TAQUARAL  ·  CAMPINAS  ·  ODONTOLOGIA  ·", "selo_letra": "I",
+  "hero": {"titulo": "O dentista que você não vai adiar.", "texto": "Consultas no horário marcado, explicação clara de cada tratamento e uma equipe de especialistas para cuidar do seu sorriso e de toda a família.", "img": "photo-1758600588701-3aa5bb5d4e18", "alt": "Mulher sorrindo"},
+  "servicos_titulo": "Tratamentos", "servicos_texto": "Da prevenção à reabilitação, com especialistas de cada área atendendo no mesmo endereço.",
+  "servicos": [
+    {"nome": "Clínico geral", "texto": "Check-up, limpeza e restaurações para manter tudo em dia.", "img": "photo-1606811971618-4486d14f3f99"},
+    {"nome": "Clareamento", "texto": "Em consultório ou caseiro, sempre com acompanhamento profissional.", "img": "photo-1677026010083-78ec7f1b84ed"},
+    {"nome": "Odontopediatria", "texto": "Atendimento paciente e lúdico para as crianças.", "img": "photo-1611690061822-b707a67bfebb"},
+    {"nome": "Ortodontia", "texto": "Aparelhos fixos e alinhadores transparentes.", "img": "photo-1644335326474-544fbcf8855f"}
+  ],
+  "sobre": {"titulo": "Uma equipe que explica antes de tratar.", "texto": ["Na Odonto Ipê, cada paciente sai da primeira consulta sabendo exatamente o que precisa, quanto custa e quanto tempo leva.", "Reunimos especialistas de diferentes áreas para que você resolva tudo em um só lugar, com prontuário único e acompanhamento contínuo."], "img": "photo-1673865641073-4479f93a7776", "alt": "Dentista da clínica", "nome": "Dra. Marina Lopes", "cargo": "Cirurgiã-dentista, CRO-SP 00000"},
+  "passos_titulo": "Como é a primeira consulta", "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+  "passos": [
+    {"titulo": "Agendamento pelo WhatsApp", "texto": "Escolha o melhor dia e horário em poucos minutos."},
+    {"titulo": "Avaliação completa", "texto": "Exame clínico, fotos e, se preciso, radiografia no próprio consultório."},
+    {"titulo": "Plano e orçamento", "texto": "Você recebe o plano de tratamento por escrito, com prazos e valores."}
+  ],
+  "galeria_titulo": "A clínica", "galeria_texto": "Consultórios equipados e uma recepção tranquila para a sua espera ser curta e confortável.",
+  "galeria": ["photo-1781513144825-aa1e284c5950", "photo-1731514721772-329626f84c8b", "photo-1665231795856-769fb08a90bc"],
+  "faq": [
+    ["Vocês atendem convênio?", "Atendemos particular e alguns convênios. Envie o nome do seu plano pelo WhatsApp para confirmarmos."],
+    ["Atendem urgência?", "Sim, reservamos horários diários para casos de dor. Chame no WhatsApp e informe que é urgência."],
+    ["Quais formas de pagamento vocês aceitam?", "Pix, cartão de débito e crédito, com parcelamento para tratamentos mais longos."],
+    ["A partir de que idade atendem crianças?", "Recomendamos a primeira consulta assim que nascerem os primeiros dentinhos."]
+  ],
+  "endereco": "Avenida Heitor Penteado, 1000, Taquaral, Campinas, SP",
+  "horarios": [["Segunda a sexta","8h às 19h"],["Sábado","8h às 12h"]],
+  "cta_final": {"titulo": "Seu próximo check-up começa aqui.", "texto": "Agende pelo WhatsApp e escolha o horário que funciona para você.", "img": "photo-1567516364473-233c4b6fcfbe"},
+  "responsavel_tecnico": "Dra. Marina Lopes, CRO-SP 00000"
+}

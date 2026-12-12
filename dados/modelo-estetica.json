@@ -1,0 +1,37 @@
+{
+  "slug": "estetica", "pasta": "modelos", "tipo": "estetica", "previa": true,
+  "nome": "Maison Alba", "marca_sub": "Estética avançada", "seo_titulo": "Estética facial e corporal em Campinas",
+  "whatsapp": "19900000000", "telefone": "(19) 90000-0000", "instagram": "maisonalba",
+  "wa_msg": "agendar uma avaliação.", "cta": "Agendar avaliação", "cta_curto": "Agendar",
+  "menu": [["servicos","Tratamentos"],["sobre","Sobre"],["consulta","Primeira consulta"],["contato","Contato"]],
+  "google_nota": "4,9", "google_avaliacoes": "212", "google_url": "",
+  "fatos": [["12 anos","atendendo no Cambuí"]],
+  "selo_texto": "CAMBUÍ  ·  CAMPINAS  ·  DESDE 2014  ·", "selo_letra": "A",
+  "hero": {"titulo": "Cuidado que respeita o seu rosto.", "texto": "Tratamentos faciais e corporais planejados depois de uma avaliação individual, com tecnologia atual e uma equipe que explica cada etapa antes de começar.", "img": "photo-1713207524097-596f3c17afc3", "alt": "Mulher de pele natural sobre fundo bege"},
+  "servicos_titulo": "Tratamentos", "servicos_texto": "Cada protocolo é indicado na avaliação, conforme a sua pele, o seu momento e o que você deseja.",
+  "servicos": [
+    {"nome": "Limpeza de pele", "texto": "Higienização profunda, extração e hidratação, no ritmo da sua pele.", "img": "photo-1570172619644-dfd03ed5d881"},
+    {"nome": "Skincare clínico", "texto": "Ativos escolhidos para manchas, oleosidade ou sinais de idade.", "img": "photo-1655026392641-bf283a5f12d4"},
+    {"nome": "Depilação a laser", "texto": "Sessões rápidas com equipamento adequado a cada tipo de pele.", "img": "photo-1700760933574-9f0f4ea9aa3b"},
+    {"nome": "Peeling", "texto": "Renovação da pele com protocolo definido em consulta.", "img": "photo-1761718209708-9ab9ba1c7252"}
+  ],
+  "sobre": {"titulo": "Uma clínica pensada para você se sentir à vontade.", "texto": ["A Maison Alba nasceu da vontade de oferecer estética com calma: consultas sem pressa, explicações claras e um plano que faz sentido para a sua rotina.", "Antes de qualquer procedimento, conversamos sobre expectativas, cuidados e o que cada tratamento pode ou não fazer por você."], "img": "photo-1781888678827-401a5a11516a", "alt": "Profissional da clínica sorrindo", "nome": "Dra. Helena Duarte", "cargo": "Biomédica esteta, CRBM 00000"},
+  "passos_titulo": "Como é a primeira consulta", "passos_texto": "Do primeiro contato ao início do tratamento, em três passos.",
+  "passos": [
+    {"titulo": "Você chama no WhatsApp", "texto": "Nossa equipe responde, tira dúvidas iniciais e encontra o melhor horário."},
+    {"titulo": "Avaliação individual", "texto": "Analisamos a sua pele, ouvimos o que você deseja e explicamos as opções."},
+    {"titulo": "Plano sob medida", "texto": "Você recebe o protocolo indicado, o número de sessões e os cuidados em casa."}
+  ],
+  "galeria_titulo": "O nosso espaço", "galeria_texto": "Salas reservadas, luz natural e um ambiente pensado para o descanso.",
+  "galeria": ["photo-1781513144825-aa1e284c5950", "photo-1762625570087-6d98fca29531", "photo-1759262151080-e05ba1c6294f"],
+  "faq": [
+    ["Preciso de avaliação antes do tratamento?", "Sim. A avaliação define o protocolo mais indicado para a sua pele e evita procedimentos desnecessários."],
+    ["Quanto tempo dura cada sessão?", "Depende do tratamento. A maioria leva entre 40 minutos e 1 hora e meia."],
+    ["Quais formas de pagamento vocês aceitam?", "Pix, cartão de débito e crédito, com opção de parcelamento em pacotes."],
+    ["Tem estacionamento?", "Há estacionamento conveniado a uma quadra da clínica."]
+  ],
+  "endereco": "Rua Coronel Quirino, 1000, Cambuí, Campinas, SP",
+  "horarios": [["Segunda a sexta","9h às 20h"],["Sábado","9h às 14h"]],
+  "cta_final": {"titulo": "Comece pela avaliação.", "texto": "Converse com a nossa equipe e escolha o melhor horário para você.", "img": "photo-1648775507324-b48dd3791fa5"},
+  "responsavel_tecnico": "Dra. Helena Duarte, CRBM 00000"
+}

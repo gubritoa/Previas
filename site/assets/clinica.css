@@ -1,0 +1,73 @@
+/* ===== Modelo Clínica (estética e odontologia) ===== */
+.t-estetica{--bg:#F6F1EE;--surface:#EFE6E1;--ink:#2E2420;--muted:#76675F;--accent:#8C6656;--accent-2:#6E4E41;--on-accent:#FBF7F4;--line:#E2D6CF;--line-strong:#C9B7AD;--ph:#E4D7CF;--band:#3B2D27;--on-band:#F3EAE4}
+.t-odonto{--bg:#F3F5F3;--surface:#E5ECE8;--ink:#1D2A28;--muted:#5E6E6A;--accent:#2F5D57;--accent-2:#234843;--on-accent:#F4F8F6;--line:#D6E0DB;--line-strong:#B4C5BE;--ph:#D3DFD9;--band:#1F3331;--on-band:#E9F1ED}
+.t-estetica,.t-odonto{--f-display:"Cormorant Garamond",Georgia,serif;--f-body:"Jost",system-ui,sans-serif;--w-display:300;--w-body:400;--ls-display:-0.015em;--r-img:28px}
+
+/* Hero com arco */
+.c-hero{padding:clamp(40px,6vw,80px) 0 clamp(64px,8vw,104px)}
+.c-hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,6vw,96px);align-items:center}
+.c-hero h1{font-size:clamp(50px,7.4vw,104px)}
+.c-hero .lead{font-size:19px;color:var(--muted);max-width:44ch;margin:28px 0 36px}
+.c-hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.c-proof{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.c-proof strong{display:block;font-family:var(--f-display);font-size:34px;font-weight:400;color:var(--ink);line-height:1.1}
+.c-arch{position:relative;justify-self:end;width:min(100%,500px)}
+.c-arch .frame{aspect-ratio:4/5.2;border-radius:999px 999px var(--r-img) var(--r-img);overflow:hidden}
+.c-arch .frame img{width:100%;height:100%;object-fit:cover}
+.c-seal{position:absolute;left:-58px;bottom:56px;width:132px;height:132px;border-radius:50%;background:var(--bg);display:grid;place-items:center;box-shadow:0 18px 40px rgba(40,25,20,.10)}
+.c-seal svg{width:118px;height:118px;fill:var(--accent);font:500 10.5px/1 var(--f-body);letter-spacing:.24em}
+.c-seal b{position:absolute;font-family:var(--f-display);font-weight:400;font-size:34px;color:var(--ink)}
+@media (max-width:900px){.c-hero .wrap{grid-template-columns:1fr}.c-arch{justify-self:center;width:min(86%,440px)}.c-seal{left:-24px;width:110px;height:110px}.c-seal svg{width:98px;height:98px}}
+
+/* Serviços em arcos */
+.c-services{background:var(--surface)}
+.c-svc-row{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.c-svc .img{aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;margin-bottom:22px}
+.c-svc .img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.c-svc:hover .img img{transform:scale(1.04)}
+.c-svc h3{font-size:30px;margin-bottom:8px}
+.c-svc p{color:var(--muted);font-size:15.5px;margin:0}
+@media (max-width:980px){.c-svc-row{grid-template-columns:repeat(4,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-right:-24px;padding-right:24px}.c-svc{scroll-snap-align:start}}
+
+/* Sobre */
+.c-about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,7vw,110px);align-items:center}
+.c-about .img{aspect-ratio:4/5;border-radius:var(--r-img);overflow:hidden}
+.c-about .img img{width:100%;height:100%;object-fit:cover}
+.c-about h2{font-size:clamp(38px,5vw,60px);margin-bottom:28px}
+.c-about p{color:var(--muted);max-width:56ch}
+.c-sign{margin-top:32px;display:flex;flex-direction:column}
+.c-sign b{font-family:var(--f-display);font-weight:400;font-style:italic;font-size:32px}
+.c-sign span{font-size:14px;color:var(--muted)}
+@media (max-width:860px){.c-about .wrap{grid-template-columns:1fr}}
+
+/* Passos (sequência real) */
+.c-steps{background:var(--band);color:var(--on-band)}
+.c-steps .sec-head p{color:color-mix(in srgb,var(--on-band) 70%,transparent)}
+.c-steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s}
+.c-steps li{counter-increment:s;border-top:1px solid color-mix(in srgb,var(--on-band) 25%,transparent);padding-top:28px}
+.c-steps li::before{content:counter(s);font-family:var(--f-display);font-size:64px;line-height:1;display:block;margin-bottom:18px;color:color-mix(in srgb,var(--on-band) 55%,transparent)}
+.c-steps h3{font-size:30px;margin-bottom:10px}
+.c-steps p{color:color-mix(in srgb,var(--on-band) 72%,transparent);margin:0}
+@media (max-width:860px){.c-steps ol{grid-template-columns:1fr}}
+
+/* Ambiente */
+.c-gallery{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:280px 280px;gap:20px}
+.c-gallery figure{margin:0;border-radius:var(--r-img);overflow:hidden}
+.c-gallery figure:first-child{grid-row:span 2}
+.c-gallery img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.c-gallery{grid-template-columns:1fr;grid-template-rows:320px 220px 220px}.c-gallery figure:first-child{grid-row:auto}}
+
+/* Avaliações reais */
+.c-reviews{text-align:center}
+.c-reviews .score{font-family:var(--f-display);font-size:clamp(88px,12vw,150px);line-height:.9}
+.c-reviews .stars{color:var(--accent);letter-spacing:6px;font-size:22px;margin:14px 0}
+.c-reviews p{color:var(--muted)}
+
+/* CTA final */
+.c-cta{position:relative;color:#fff;padding:clamp(96px,14vw,170px) 0;overflow:hidden;background:var(--band)}
+.c-cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.c-cta .wrap{position:relative;max-width:760px;text-align:center}
+.c-cta h2{font-size:clamp(42px,6vw,76px);margin-bottom:22px}
+.c-cta p{font-size:18px;opacity:.9;margin-bottom:36px}
+.c-cta .btn{background:#fff;color:var(--ink);border-color:#fff}
+.c-cta .btn:hover{background:var(--bg);border-color:var(--bg)}

@@ -1,0 +1,50 @@
+/* ===== Modelo Barbearia ===== */
+.t-barbearia{--bg:#ECE6DA;--surface:#E2DACB;--ink:#1F211B;--muted:#5F5E52;--accent:#3E4630;--accent-2:#2C3322;--on-accent:#F3EEE3;--line:#D3CAB8;--line-strong:#A79D88;--ph:#4A4F3F;--band:#2B3022;--on-band:#EFE9DC;--brass:#B48A4E;
+  --f-display:"Young Serif",Georgia,serif;--f-body:"Archivo",system-ui,sans-serif;--w-display:400;--ls-display:-0.02em;--r-img:14px;--r-btn:10px;--map-filter:sepia(.25) saturate(.8)}
+
+.b-hero{position:relative;min-height:min(88vh,820px);display:flex;align-items:flex-end;color:var(--on-band);background:var(--band);padding:0 0 clamp(48px,7vw,88px)}
+.b-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.b-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,28,20,.15) 0%,rgba(25,28,20,.35) 45%,rgba(25,28,20,.88) 100%);z-index:1}
+.b-hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:end}
+.b-hero h1{font-size:clamp(52px,8.6vw,128px);line-height:.95}
+.b-hero .lead{font-size:19px;max-width:40ch;opacity:.88;margin:26px 0 34px}
+.b-hero .btn{background:var(--brass);border-color:var(--brass);color:#1d1a14}
+.b-hero .btn:hover{background:#c99d5f;border-color:#c99d5f}
+.b-hero .btn.ghost{background:transparent;color:var(--on-band);border-color:rgba(239,233,220,.45)}
+.b-hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.b-card{background:rgba(239,233,220,.1);backdrop-filter:blur(12px);border:1px solid rgba(239,233,220,.22);border-radius:16px;padding:24px 26px;font-size:15px}
+.b-card strong{font-family:var(--f-display);font-weight:400;font-size:44px;display:block;line-height:1}
+.b-card .row{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-top:1px solid rgba(239,233,220,.18)}
+.b-card .row:first-of-type{margin-top:14px}
+@media (max-width:860px){.b-hero .wrap{grid-template-columns:1fr}}
+
+/* Tabela de preços estilo quadro de barbearia */
+.b-menu{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
+.b-item{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.b-item h3{font-size:26px}
+.b-item .dots{border-bottom:2px dotted var(--line-strong);transform:translateY(-6px)}
+.b-item .price{font-family:var(--f-display);font-size:26px}
+.b-item p{grid-column:1/-1;margin:6px 0 0;color:var(--muted);font-size:15px}
+@media (max-width:860px){.b-menu{grid-template-columns:1fr}}
+
+.b-split{background:var(--band);color:var(--on-band)}
+.b-split .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);align-items:center}
+.b-split .img{aspect-ratio:5/4;border-radius:var(--r-img);overflow:hidden}
+.b-split .img img{width:100%;height:100%;object-fit:cover}
+.b-split h2{font-size:clamp(38px,5vw,62px);margin-bottom:24px}
+.b-split p{opacity:.8;max-width:52ch}
+.b-split ul{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}
+.b-split li{display:flex;gap:14px;align-items:center}
+.b-split li::before{content:"";width:28px;height:1px;background:var(--brass)}
+@media (max-width:860px){.b-split .wrap{grid-template-columns:1fr}}
+
+.b-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.b-strip figure{margin:0;aspect-ratio:3/4;border-radius:var(--r-img);overflow:hidden}
+.b-strip figure:nth-child(even){transform:translateY(36px)}
+.b-strip img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.b-strip{grid-template-columns:1fr 1fr}.b-strip figure:nth-child(even){transform:none}}
+
+.b-cta{background:var(--accent);color:var(--on-accent);padding:clamp(64px,9vw,110px) 0}
+.b-cta .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:32px}
+.b-cta h2{font-size:clamp(40px,6vw,80px)}
+.b-cta .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}

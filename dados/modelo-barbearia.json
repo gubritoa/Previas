@@ -1,0 +1,30 @@
+{
+  "slug": "barbearia", "pasta": "modelos", "tipo": "barbearia", "previa": true,
+  "nome": "Navalha Velha", "marca_sub": "Barbearia desde 2016", "seo_titulo": "Barbearia em Barão Geraldo, Campinas",
+  "whatsapp": "19900000000", "telefone": "(19) 90000-0000", "instagram": "navalhavelha",
+  "wa_msg": "agendar um horário.", "cta": "Agendar horário", "cta_curto": "Agendar",
+  "menu": [["servicos","Serviços"],["sobre","A casa"],["espaco","Ambiente"],["contato","Contato"]],
+  "google_nota": "4,9", "google_avaliacoes": "348", "google_url": "",
+  "hero": {"titulo": "Corte bem feito não tem pressa.", "texto": "Cortes clássicos e modernos, barba na toalha quente e um café enquanto você espera. Em Barão Geraldo desde 2016.", "img": "photo-1503951914875-452162b0f3f1", "alt": "Cliente na cadeira da barbearia"},
+  "servicos_titulo": "Serviços e preços", "servicos_texto": "Valores de referência. Agende pelo WhatsApp e garanta o seu horário.",
+  "servicos": [
+    {"nome": "Corte", "preco": "R$ 55", "texto": "Tesoura ou máquina, com lavagem e finalização."},
+    {"nome": "Barba", "preco": "R$ 45", "texto": "Toalha quente, navalha e hidratação."},
+    {"nome": "Corte e barba", "preco": "R$ 90", "texto": "O combo completo da casa."},
+    {"nome": "Degradê", "preco": "R$ 60", "texto": "Do low ao high fade, com acabamento na navalha."},
+    {"nome": "Sobrancelha", "preco": "R$ 20", "texto": "Alinhamento na navalha ou na pinça."},
+    {"nome": "Pigmentação", "preco": "R$ 40", "texto": "Para barba ou cabelo, com tom natural."}
+  ],
+  "sobre": {"titulo": "Uma barbearia de bairro, do jeito que deve ser.", "texto": ["A Navalha Velha é o lugar onde você conhece o barbeiro pelo nome e ele lembra como você gosta do corte.", "Cadeiras de couro, música boa e horário respeitado: quem agenda não espera."], "img": "photo-1657105052497-f996284ffff8", "alt": "Barbeiro aparando o cabelo de um cliente"},
+  "diferenciais": ["Horário marcado, sem fila", "Café, água e cerveja gelada", "Estacionamento na porta"],
+  "galeria_titulo": "A casa", "galeria_texto": "Um espaço confortável para relaxar enquanto cuidamos do seu visual.",
+  "galeria": ["photo-1585747860715-2ba37e788b70", "photo-1621605815971-fbc98d665033", "photo-1773904215697-e6c21fc27ac2", "photo-1605497788044-5a32c7078486"],
+  "faq": [
+    ["Preciso agendar?", "Recomendamos agendar pelo WhatsApp. Encaixes dependem da agenda do dia."],
+    ["Quais formas de pagamento vocês aceitam?", "Pix, dinheiro e cartões de débito e crédito."],
+    ["Atendem crianças?", "Sim, a partir de 4 anos, com corte no mesmo valor do adulto."]
+  ],
+  "endereco": "Avenida Albino J. B. de Oliveira, 1000, Barão Geraldo, Campinas, SP",
+  "horarios": [["Terça a sexta","10h às 20h"],["Sábado","9h às 18h"]],
+  "cta_final": {"titulo": "Sua cadeira está esperando."}
+}
