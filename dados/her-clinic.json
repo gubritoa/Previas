@@ -38,8 +38,8 @@
  "hero": {
   "titulo": "Sobrancelhas e pele, com o cuidado que você merece.",
   "texto": "Micropigmentação, design de sobrancelhas e tratamentos estéticos em um espaço pensado para você se sentir bem do começo ao fim, no coração do Cambuí.",
-  "img": "photo-1713207524097-596f3c17afc3",
-  "alt": "Mulher de pele natural sobre fundo bege"
+  "img": "photo-1781888678827-401a5a11516a",
+  "alt": "Mulher sorrindo em ambiente claro"
  },
  "servicos_titulo": "Serviços",
  "servicos_texto": "Cada atendimento começa entendendo o seu rosto, o seu estilo e o resultado que você procura.",
@@ -47,17 +47,17 @@
   {
    "nome": "Design de sobrancelhas",
    "texto": "Desenho personalizado, pensado para o formato do seu rosto.",
-   "img": "photo-1570172619644-dfd03ed5d881"
+   "img": "photo-1655026392641-bf283a5f12d4"
   },
   {
    "nome": "Micropigmentação",
    "texto": "Sobrancelhas preenchidas e naturais, com técnica e pigmentos de qualidade.",
-   "img": "photo-1655026392641-bf283a5f12d4"
+   "img": "photo-1713207524097-596f3c17afc3"
   },
   {
    "nome": "Estética facial",
    "texto": "Limpeza de pele e tratamentos para uma pele bonita e saudável.",
-   "img": "photo-1761718209708-9ab9ba1c7252"
+   "img": "photo-1570172619644-dfd03ed5d881"
   },
   {
    "nome": "Cuidados corporais",

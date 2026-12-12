@@ -71,3 +71,4 @@
 .c-cta p{font-size:18px;opacity:.9;margin-bottom:36px}
 .c-cta .btn{background:#fff;color:var(--ink);border-color:#fff}
 .c-cta .btn:hover{background:var(--bg);border-color:var(--bg)}
+.c-svc-row{scrollbar-width:none}.c-svc-row::-webkit-scrollbar{display:none}
