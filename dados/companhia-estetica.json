@@ -1,0 +1,129 @@
+{
+ "slug": "companhia-estetica",
+ "tipo": "estetica",
+ "previa": true,
+ "nome": "Companhia Estética Concept",
+ "marca_sub": "Estética avançada",
+ "seo_titulo": "Estética avançada no Cambuí, Campinas",
+ "whatsapp": "19989802121",
+ "telefone": "(19) 98980-2121",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar pelo WhatsApp",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "56",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJ9QGFhzDPyJQRxNxY9TenonE",
+ "fatos": [],
+ "selo_texto": "CAMBUÍ  ·  CAMPINAS  ·  CONCEPT  ·  ",
+ "selo_letra": "C",
+ "hero": {
+  "titulo": "Realce a sua beleza com naturalidade.",
+  "texto": "Harmonização, preenchimento labial e cuidados com a pele em um espaço impecável no Cambuí, com avaliação individual.",
+  "img": "photo-1758600588701-3aa5bb5d4e18",
+  "alt": "Imagem ilustrativa de estética"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada atendimento começa por uma conversa sobre a sua pele, a sua rotina e o que você procura.",
+ "servicos": [
+  {
+   "nome": "Preenchimento labial",
+   "texto": "Planejado na avaliação, respeitando o seu rosto.",
+   "img": "photo-1713207524097-596f3c17afc3"
+  },
+  {
+   "nome": "Toxina botulínica",
+   "texto": "Indicação individual, após avaliação.",
+   "img": "photo-1655026392641-bf283a5f12d4"
+  },
+  {
+   "nome": "Tratamentos faciais",
+   "texto": "Cuidados para uma pele saudável.",
+   "img": "photo-1570172619644-dfd03ed5d881"
+  },
+  {
+   "nome": "Avaliação estética",
+   "texto": "Conversa sem pressa sobre o que você deseja.",
+   "img": "photo-1761718209708-9ab9ba1c7252"
+  }
+ ],
+ "sobre": {
+  "titulo": "Um espaço impecável e uma avaliação sem pressa.",
+  "texto": [
+   "Antes de qualquer procedimento, conversamos sobre o que você deseja e o que cada tratamento pode fazer por você.",
+   "Profissionais habilitados e um ambiente pensado para o seu conforto."
+  ],
+  "img": "photo-1762625570087-6d98fca29531",
+  "alt": "Ambiente de clínica de estética",
+  "nome": "Equipe Companhia Estética",
+  "cargo": "Estética avançada, Cambuí"
+ },
+ "passos_titulo": "Como agendar",
+ "passos_texto": "Do primeiro contato ao seu horário, em três passos.",
+ "passos": [
+  {
+   "titulo": "Chame no WhatsApp",
+   "texto": "Conte o que você procura e tire suas dúvidas."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Entendemos a sua pele e indicamos o tratamento certo para você."
+  },
+  {
+   "titulo": "Seu tratamento",
+   "texto": "Você recebe o plano de sessões e os cuidados para casa."
+  }
+ ],
+ "galeria_titulo": "O espaço",
+ "galeria_texto": "Um ambiente acolhedor, pensado para você relaxar.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1648775507324-b48dd3791fa5",
+  "photo-1762625570087-6d98fca29531"
+ ],
+ "faq": [
+  [
+   "Preciso de avaliação antes?",
+   "Sim. A avaliação define o tratamento mais indicado para você."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Dr. Emílio Ribas, 755, Cambuí, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "9h às 19h"
+  ],
+  [
+   "Sábado",
+   "9h às 17h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Comece pela avaliação.",
+  "texto": "Fale pelo WhatsApp e escolha o melhor horário.",
+  "img": "photo-1648775507324-b48dd3791fa5"
+ },
+ "responsavel_tecnico": ""
+}

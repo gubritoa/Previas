@@ -1,0 +1,144 @@
+{
+ "slug": "gs-marcenaria",
+ "tipo": "marcenaria",
+ "previa": true,
+ "nome": "GS Marcenaria",
+ "marca_sub": "Móveis planejados",
+ "seo_titulo": "Marcenaria e móveis planejados em Campinas",
+ "whatsapp": "19995844931",
+ "telefone": "(19) 99584-4931",
+ "instagram": "",
+ "wa_msg": "pedir um orçamento.",
+ "cta": "Pedir orçamento",
+ "cta_curto": "Orçamento",
+ "menu": [
+  [
+   "projetos",
+   "Projetos"
+  ],
+  [
+   "processo",
+   "Como trabalhamos"
+  ],
+  [
+   "duvidas",
+   "Dúvidas"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "hero": {
+  "titulo": "Feito sob medida.",
+  "texto": "Cozinhas, lavanderias, quartos e armários planejados em Campinas, com acabamento caprichado e entrega no prazo.",
+  "img": "photo-1771371282665-545256b20dca",
+  "alt": "Cozinha planejada em madeira"
+ },
+ "sobre": {
+  "titulo": "Do projeto à montagem, com preço justo e prazo cumprido.",
+  "texto": [
+   "Cada móvel é pensado para o seu espaço e a sua rotina, com atenção a cada detalhe do acabamento.",
+   "Clientes de Campinas e região confiam na GS para a casa inteira: cozinha, lavanderia e quartos."
+  ]
+ },
+ "galeria_titulo": "Ambientes que fazemos",
+ "galeria_texto": "Imagens ilustrativas. Na versão final, entram fotos dos seus projetos.",
+ "projetos": [
+  {
+   "nome": "Cozinha planejada",
+   "local": "Projeto sob medida",
+   "img": "photo-1771888703722-ee7ad9143a67"
+  },
+  {
+   "nome": "Cozinha em madeira",
+   "local": "Acabamento natural",
+   "img": "photo-1631048835473-73c7aaf86096"
+  },
+  {
+   "nome": "Armários",
+   "local": "Do chão ao teto",
+   "img": "photo-1610733374054-59454fe657cd"
+  },
+  {
+   "nome": "Bancadas",
+   "local": "Funcionais e bonitas",
+   "img": "photo-1598698628529-78863e5d4b2b"
+  },
+  {
+   "nome": "Ilha gourmet",
+   "local": "Para receber bem",
+   "img": "photo-1502005097973-6a7082348e28"
+  }
+ ],
+ "passos_titulo": "Como trabalhamos",
+ "passos_texto": "Um processo claro, com prazo definido em contrato.",
+ "passos": [
+  {
+   "titulo": "Visita técnica",
+   "texto": "Medimos o ambiente e entendemos como você usa cada espaço."
+  },
+  {
+   "titulo": "Projeto 3D",
+   "texto": "Você vê o móvel pronto antes da produção e aprova cada detalhe."
+  },
+  {
+   "titulo": "Fabricação",
+   "texto": "Produção na nossa marcenaria, com acabamento conferido peça a peça."
+  },
+  {
+   "titulo": "Montagem",
+   "texto": "Equipe própria, ambiente limpo ao final e garantia por escrito."
+  }
+ ],
+ "materiais": {
+  "titulo": "Materiais que envelhecem bem",
+  "texto": "Trabalhamos com fornecedores certificados e indicamos o material certo para cada uso.",
+  "img": "photo-1512916194211-3f2b7f5f7de3",
+  "itens": [
+   [
+    "Madeira maciça",
+    "Freijó, cumaru e carvalho para peças que pedem presença."
+   ],
+   [
+    "MDF de alto padrão",
+    "Lâminas naturais e cores lisas com bordas encabeçadas."
+   ],
+   [
+    "Ferragens de qualidade",
+    "Corrediças com amortecimento e dobradiças de fechamento suave."
+   ]
+  ]
+ },
+ "faq": [
+  [
+   "Vocês fazem o projeto?",
+   "Sim. O projeto faz parte do orçamento."
+  ],
+  [
+   "Qual o prazo de entrega?",
+   "Combinado no orçamento, conforme o projeto."
+  ],
+  [
+   "Atendem fora de Campinas?",
+   "Consulte pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Ângelo Sellin, 748, Jardim Myrian Moreira da Costa, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a quinta",
+   "8h às 18h"
+  ],
+  [
+   "Sexta",
+   "8h às 17h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Vamos desenhar o seu ambiente?"
+ },
+ "google_nota": "5,0",
+ "google_avaliacoes": "64",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJWValQ17FyJQRQ4K09mjYZjY"
+}

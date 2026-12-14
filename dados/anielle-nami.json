@@ -1,0 +1,125 @@
+{
+ "slug": "anielle-nami",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dra. Anielle Nami",
+ "marca_sub": "Odontologia",
+ "seo_titulo": "Dentista no Cambuí, Campinas",
+ "whatsapp": "19997492135",
+ "telefone": "(19) 99749-2135",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "4,9",
+ "google_avaliacoes": "172",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJ5yoiGwnGyJQRGNVSzM9YofI",
+ "fatos": [],
+ "selo_texto": "CAMBUÍ  ·  CAMPINAS  ·  ODONTOLOGIA  ·  ",
+ "selo_letra": "AN",
+ "hero": {
+  "titulo": "Odontologia com acolhimento e tecnologia.",
+  "texto": "Uma clínica bem equipada no Cambuí, com recepção acolhedora e atendimento para toda a família.",
+  "img": "photo-1644335326474-544fbcf8855f",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Estética dental",
+   "texto": "Tratamentos para um sorriso bonito e saudável.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Cuidados e orientação para a família toda.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  },
+  {
+   "nome": "Reabilitação",
+   "texto": "Planejamento individual para cada caso.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  }
+ ],
+ "sobre": {
+  "titulo": "Tecnologia a serviço de um atendimento humano.",
+  "texto": [
+   "A clínica une equipamentos modernos a uma equipe que recebe cada paciente com cuidado.",
+   "Atendemos adultos e crianças, com um plano de tratamento claro para cada caso."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dra. Anielle Nami",
+  "cargo": "Cirurgiã-dentista"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Atendem crianças?",
+   "Sim, atendemos a família toda."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Av. José de Sousa Campos, 1073, sala 1411, Cambuí, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "9h às 18h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dra. Anielle Nami, CRO-SP (número a confirmar)"
+}

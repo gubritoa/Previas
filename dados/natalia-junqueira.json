@@ -1,0 +1,129 @@
+{
+ "slug": "natalia-junqueira",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dra. Natália Junqueira",
+ "marca_sub": "Odontologia integrada",
+ "seo_titulo": "Dentista no Taquaral, Campinas",
+ "whatsapp": "19999861811",
+ "telefone": "(19) 99986-1811",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "51",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJZUNnQVfJyJQRlK2Sg917v6w",
+ "fatos": [],
+ "selo_texto": "TAQUARAL  ·  CAMPINAS  ·  ODONTOLOGIA  ·  ",
+ "selo_letra": "NJ",
+ "hero": {
+  "titulo": "Para quem tem medo de dentista, também.",
+  "texto": "Odontologia integrada no Taquaral, com atendimento calmo, ético e humano, e horários também aos sábados.",
+  "img": "photo-1758600588701-3aa5bb5d4e18",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Estética dental",
+   "texto": "Tratamentos para um sorriso harmonioso.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Urgências",
+   "texto": "Atendimento quando você mais precisa.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Cuidados para a família toda.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  }
+ ],
+ "sobre": {
+  "titulo": "Técnica, ética e um atendimento humano.",
+  "texto": [
+   "Muitos pacientes chegam com medo de dentista. Por isso, cada procedimento é explicado e feito com calma.",
+   "Odontologia integrada: vários tratamentos resolvidos no mesmo lugar."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dra. Natália Junqueira",
+  "cargo": "Cirurgiã-dentista"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Atendem urgência?",
+   "Chame no WhatsApp e informe que é urgência."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Castro Alves, 288, Taquaral, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "8h às 18h"
+  ],
+  [
+   "Sábado",
+   "9h às 14h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dra. Natália Junqueira, CRO-SP (número a confirmar)"
+}

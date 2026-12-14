@@ -1,0 +1,121 @@
+{
+ "slug": "ligia-ferrinho",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dra. Lígia Ferrinho",
+ "marca_sub": "Odontologia, Taquaral",
+ "seo_titulo": "Dentista no Taquaral, Campinas",
+ "whatsapp": "19997745823",
+ "telefone": "(19) 99774-5823",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "37",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJtcgbHQDFyJQRRaEIqQGEer8",
+ "fatos": [],
+ "selo_texto": "TAQUARAL  ·  CAMPINAS  ·  ODONTOLOGIA  ·  ",
+ "selo_letra": "LF",
+ "hero": {
+  "titulo": "Cada etapa do tratamento explicada com calma.",
+  "texto": "Atendimento odontológico no Taquaral, em um consultório limpo, organizado e bem equipado.",
+  "img": "photo-1677026010083-78ec7f1b84ed",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Tratamento de canal",
+   "texto": "Com segurança e explicação de cada passo.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  },
+  {
+   "nome": "Estética dental",
+   "texto": "Cuidados com o seu sorriso.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Orientação para manter tudo em dia.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  }
+ ],
+ "sobre": {
+  "titulo": "Segurança e tranquilidade em cada consulta.",
+  "texto": [
+   "A Dra. Lígia explica cada passo do tratamento de forma clara, para você se sentir tranquilo.",
+   "Um consultório limpo, organizado e bem equipado no Taquaral."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dra. Lígia Ferrinho",
+  "cargo": "Cirurgiã-dentista"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Amélia Bueno, 277, Taquaral, Campinas, SP",
+ "horarios": [
+  [
+   "Atendimento",
+   "Com hora marcada pelo WhatsApp"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dra. Lígia Ferrinho, CRO-SP (número a confirmar)"
+}

@@ -1,0 +1,115 @@
+{
+ "slug": "barbearia-do-get",
+ "tipo": "barbearia",
+ "previa": true,
+ "nome": "Barbearia do Get",
+ "marca_sub": "Barão Geraldo, Campinas",
+ "seo_titulo": "Barbearia em Barão Geraldo, Campinas",
+ "whatsapp": "19981697496",
+ "telefone": "(19) 98169-7496",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar horário",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "sobre",
+   "A casa"
+  ],
+  [
+   "espaco",
+   "Ambiente"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "171",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJrUukyW3HyJQRo3TieSRifw4",
+ "hero": {
+  "titulo": "A barbearia de família de Barão Geraldo.",
+  "texto": "Corte e barba com capricho, ambiente agradável e aquela resenha boa, das 7h às 21h.",
+  "img": "photo-1773904215697-e6c21fc27ac2",
+  "alt": "Barbearia"
+ },
+ "servicos_titulo": "Serviços",
+ "servicos_texto": "Agende pelo WhatsApp e garanta o seu horário.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "texto": "Na tesoura ou na máquina, com acabamento caprichado."
+  },
+  {
+   "nome": "Barba",
+   "texto": "Desenho, toalha quente e navalha."
+  },
+  {
+   "nome": "Corte e barba",
+   "texto": "O combo completo."
+  },
+  {
+   "nome": "Degradê",
+   "texto": "Do low ao high fade."
+  },
+  {
+   "nome": "Corte infantil",
+   "texto": "Paciência com os pequenos."
+  },
+  {
+   "nome": "Sobrancelha",
+   "texto": "Alinhamento para fechar o visual."
+  }
+ ],
+ "sobre": {
+  "titulo": "Um salão de família, 100% profissional.",
+  "texto": [
+   "Na Barbearia do Get, o atendimento é atencioso, o preço é justo e o ambiente é de casa.",
+   "Horários amplos, do começo da manhã até a noite."
+  ],
+  "img": "photo-1657105052497-f996284ffff8",
+  "alt": "Barbeiro trabalhando"
+ },
+ "diferenciais": [
+  "Aberto das 7h às 21h",
+  "Atendimento para a família toda",
+  "Preço justo"
+ ],
+ "galeria_titulo": "A casa",
+ "galeria_texto": "Um espaço confortável para você relaxar.",
+ "galeria": [
+  "photo-1585747860715-2ba37e788b70",
+  "photo-1621605815971-fbc98d665033",
+  "photo-1773904215697-e6c21fc27ac2",
+  "photo-1605497788044-5a32c7078486"
+ ],
+ "faq": [
+  [
+   "Preciso agendar?",
+   "Recomendamos agendar pelo WhatsApp para garantir o seu horário."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Av. Santa Isabel, 260, Barão Geraldo, Campinas, SP",
+ "horarios": [
+  [
+   "Terça a sexta",
+   "7h às 21h"
+  ],
+  [
+   "Sábado",
+   "5h às 21h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Sua cadeira está esperando."
+ }
+}

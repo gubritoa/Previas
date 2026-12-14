@@ -1,0 +1,123 @@
+{
+ "slug": "thavma-barbearia",
+ "tipo": "barbearia",
+ "previa": true,
+ "nome": "Thávma Barbearia",
+ "marca_sub": "Parque Taquaral, Campinas",
+ "seo_titulo": "Barbearia no Parque Taquaral, Campinas",
+ "whatsapp": "19994841961",
+ "telefone": "(19) 99484-1961",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar horário",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "sobre",
+   "A casa"
+  ],
+  [
+   "espaco",
+   "Ambiente"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "218",
+ "google_url": "https://www.google.com/maps/place/?q=place_id:ChIJB7HANADFyJQRaLEDieIyiDQ",
+ "hero": {
+  "titulo": "Barbeiros experientes, estacionamento na porta.",
+  "texto": "Corte e barba com profissionais experientes, preço justo e estacionamento privativo, aberta todos os dias.",
+  "img": "photo-1605497788044-5a32c7078486",
+  "alt": "Barbearia"
+ },
+ "servicos_titulo": "Serviços",
+ "servicos_texto": "Agende pelo WhatsApp e garanta o seu horário.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "texto": "Na tesoura ou na máquina, com acabamento caprichado."
+  },
+  {
+   "nome": "Barba",
+   "texto": "Desenho, toalha quente e navalha."
+  },
+  {
+   "nome": "Corte e barba",
+   "texto": "O combo completo."
+  },
+  {
+   "nome": "Degradê",
+   "texto": "Do low ao high fade."
+  },
+  {
+   "nome": "Corte infantil",
+   "texto": "Paciência com os pequenos."
+  },
+  {
+   "nome": "Sobrancelha",
+   "texto": "Alinhamento para fechar o visual."
+  }
+ ],
+ "sobre": {
+  "titulo": "Experiência, confiança e um espaço de primeira.",
+  "texto": [
+   "Na Thávma, o cliente é atendido por barbeiros experientes e educados, que fazem o corte do jeito que você gosta.",
+   "Um espaço confortável e estacionamento privativo para facilitar a sua vida."
+  ],
+  "img": "photo-1657105052497-f996284ffff8",
+  "alt": "Barbeiro trabalhando"
+ },
+ "diferenciais": [
+  "Estacionamento privativo",
+  "Aberta todos os dias da semana",
+  "Barbeiros experientes"
+ ],
+ "galeria_titulo": "A casa",
+ "galeria_texto": "Um espaço confortável para você relaxar.",
+ "galeria": [
+  "photo-1585747860715-2ba37e788b70",
+  "photo-1621605815971-fbc98d665033",
+  "photo-1773904215697-e6c21fc27ac2",
+  "photo-1605497788044-5a32c7078486"
+ ],
+ "faq": [
+  [
+   "Preciso agendar?",
+   "Recomendamos agendar pelo WhatsApp para garantir o seu horário."
+  ],
+  [
+   "Tem estacionamento?",
+   "Sim, estacionamento privativo para clientes."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Jorge de Figueiredo Corrêa, 1355, Parque Taquaral, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "9h às 20h"
+  ],
+  [
+   "Sábado",
+   "9h às 18h"
+  ],
+  [
+   "Domingo",
+   "9h às 13h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Sua cadeira está esperando."
+ }
+}
