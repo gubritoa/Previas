@@ -8,7 +8,7 @@
 {% if preview %}<meta name="robots" content="noindex,nofollow">{% endif %}
 <meta property="og:title" content="{{ d.nome }}">
 <meta property="og:description" content="{{ d.hero.texto }}">
-<meta property="og:image" content="{{ img(d.hero.img, 1200) }}">
+<meta property="og:image" content="{{ img(d.og_img or (d.galeria[0] if d.galeria else d.hero.img), 1200) }}">
 <link rel="preload" href="{{ root }}assets/fonts.css" as="style">
 <link rel="stylesheet" href="{{ root }}assets/fonts.css">
 <link rel="stylesheet" href="{{ root }}assets/base.css">
