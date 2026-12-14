@@ -1,0 +1,129 @@
+{
+ "slug": "kalm-concept",
+ "tipo": "estetica",
+ "previa": true,
+ "nome": "KALM Concept",
+ "marca_sub": "Beleza em Barão Geraldo",
+ "seo_titulo": "Beleza e estética em Barão Geraldo, Campinas",
+ "whatsapp": "19988584334",
+ "telefone": "(19) 98858-4334",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar pelo WhatsApp",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "66",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=KALM+Concept+Campinas",
+ "fatos": [],
+ "selo_texto": "BARÃO GERALDO  ·  KALM  ·  ",
+ "selo_letra": "K",
+ "hero": {
+  "titulo": "Beleza com calma, em Barão Geraldo.",
+  "texto": "Design de sobrancelhas, maquiagem e penteados para o dia a dia e para os seus grandes momentos, em um ambiente super agradável.",
+  "img": "photo-1781888678827-401a5a11516a",
+  "alt": "Imagem ilustrativa de estética"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada atendimento começa por uma conversa sobre a sua pele, a sua rotina e o que você procura.",
+ "servicos": [
+  {
+   "nome": "Design de sobrancelhas",
+   "texto": "Desenho personalizado para o seu rosto.",
+   "img": "photo-1713207524097-596f3c17afc3"
+  },
+  {
+   "nome": "Maquiagem",
+   "texto": "Para festas, eventos e casamentos.",
+   "img": "photo-1655026392641-bf283a5f12d4"
+  },
+  {
+   "nome": "Penteados",
+   "texto": "Que duram a festa toda.",
+   "img": "photo-1759262151080-e05ba1c6294f"
+  },
+  {
+   "nome": "Noivas",
+   "texto": "Atendimento especial para o grande dia.",
+   "img": "photo-1570172619644-dfd03ed5d881"
+  }
+ ],
+ "sobre": {
+  "titulo": "Profissionais talentosas e um espaço acolhedor.",
+  "texto": [
+   "Na KALM, cada atendimento é feito com calma e atenção aos detalhes.",
+   "Muitas clientes estão com a gente há anos, e isso é o nosso maior orgulho."
+  ],
+  "img": "photo-1762625570087-6d98fca29531",
+  "alt": "Ambiente de clínica de estética",
+  "nome": "Equipe KALM",
+  "cargo": "Beleza em Barão Geraldo"
+ },
+ "passos_titulo": "Como agendar",
+ "passos_texto": "Do primeiro contato ao seu horário, em três passos.",
+ "passos": [
+  {
+   "titulo": "Chame no WhatsApp",
+   "texto": "Conte o que você procura e tire suas dúvidas."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Entendemos a sua pele e indicamos o tratamento certo para você."
+  },
+  {
+   "titulo": "Seu tratamento",
+   "texto": "Você recebe o plano de sessões e os cuidados para casa."
+  }
+ ],
+ "galeria_titulo": "O espaço",
+ "galeria_texto": "Um ambiente acolhedor, pensado para você relaxar.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1648775507324-b48dd3791fa5",
+  "photo-1762625570087-6d98fca29531"
+ ],
+ "faq": [
+  [
+   "Preciso de avaliação antes?",
+   "Sim. A avaliação define o tratamento mais indicado para você."
+  ],
+  [
+   "Atendem noivas?",
+   "Sim! Fale com a gente pelo WhatsApp para montar o seu pacote."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Antônio Galvão de O. Barros, 38, Barão Geraldo, Campinas, SP",
+ "horarios": [
+  [
+   "Atendimento",
+   "Com hora marcada pelo WhatsApp"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Comece pela avaliação.",
+  "texto": "Fale pelo WhatsApp e escolha o melhor horário.",
+  "img": "photo-1648775507324-b48dd3791fa5"
+ },
+ "responsavel_tecnico": ""
+}

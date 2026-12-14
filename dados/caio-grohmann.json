@@ -1,0 +1,129 @@
+{
+ "slug": "caio-grohmann",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dr. Caio Grohmann",
+ "marca_sub": "Odontologia, Botafogo",
+ "seo_titulo": "Dentista no Botafogo, Campinas",
+ "whatsapp": "19997896252",
+ "telefone": "(19) 99789-6252",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "70",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Dr.+Caio+Grohmann+Campinas",
+ "fatos": [],
+ "selo_texto": "BOTAFOGO  ·  CAMPINAS  ·  ODONTOLOGIA  ·  ",
+ "selo_letra": "CG",
+ "hero": {
+  "titulo": "Atendimento ágil, atencioso e sem enrolação.",
+  "texto": "Uma clínica moderna e aconchegante no Botafogo, com atendimento também aos sábados e cuidado especial com casos de dor e urgência.",
+  "img": "photo-1758600588701-3aa5bb5d4e18",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Extração de siso",
+   "texto": "Com planejamento e orientação para a recuperação.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  },
+  {
+   "nome": "Urgências",
+   "texto": "Atendimento para quem está com dor.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Cuidados para a família toda.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  }
+ ],
+ "sobre": {
+  "titulo": "Uma clínica moderna, um atendimento próximo.",
+  "texto": [
+   "Cada paciente é atendido com agilidade e atenção, do primeiro contato ao último retorno.",
+   "A clínica é moderna e aconchegante, pensada para você se sentir à vontade."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dr. Caio Grohmann",
+  "cargo": "Odontologia"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Atendem urgência?",
+   "Chame no WhatsApp e informe que é urgência."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Antônio Guimarães, 65, Botafogo, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "8h30 às 18h"
+  ],
+  [
+   "Sábado",
+   "8h30 às 12h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dr. Caio Grohmann, CRO-SP (número a confirmar)"
+}

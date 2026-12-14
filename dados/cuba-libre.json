@@ -1,0 +1,115 @@
+{
+ "slug": "cuba-libre",
+ "tipo": "barbearia",
+ "previa": true,
+ "nome": "Barbearia Cuba Libre",
+ "marca_sub": "Vila Itapura, Campinas",
+ "seo_titulo": "Barbearia na Vila Itapura, Campinas",
+ "whatsapp": "19981221852",
+ "telefone": "(19) 98122-1852",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar horário",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "sobre",
+   "A casa"
+  ],
+  [
+   "espaco",
+   "Ambiente"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "4,9",
+ "google_avaliacoes": "169",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Barbearia+Cuba+Libre+Campinas",
+ "hero": {
+  "titulo": "Cortes excelentes, gente boa e cliente fiel.",
+  "texto": "Corte e barba na Vila Itapura, de segunda a sábado, num ambiente de quem já é de casa.",
+  "img": "photo-1773904215697-e6c21fc27ac2",
+  "alt": "Barbearia"
+ },
+ "servicos_titulo": "Serviços",
+ "servicos_texto": "Agende pelo WhatsApp e garanta o seu horário.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "texto": "Na tesoura ou na máquina, com acabamento caprichado."
+  },
+  {
+   "nome": "Barba",
+   "texto": "Desenho, toalha quente e navalha."
+  },
+  {
+   "nome": "Corte e barba",
+   "texto": "O combo completo."
+  },
+  {
+   "nome": "Degradê",
+   "texto": "Do low ao high fade."
+  },
+  {
+   "nome": "Corte infantil",
+   "texto": "Paciência com os pequenos."
+  },
+  {
+   "nome": "Sobrancelha",
+   "texto": "Alinhamento para fechar o visual."
+  }
+ ],
+ "sobre": {
+  "titulo": "Cliente da Cuba Libre não troca de barbearia.",
+  "texto": [
+   "Tem cliente há mais de três anos que não troca por nada, e a gente trabalha para manter isso.",
+   "Ambiente descontraído e atendimento de segunda a sábado."
+  ],
+  "img": "photo-1657105052497-f996284ffff8",
+  "alt": "Barbeiro trabalhando"
+ },
+ "diferenciais": [
+  "Aberta de segunda a sábado",
+  "Até as 20h durante a semana",
+  "Corte e barba no capricho"
+ ],
+ "galeria_titulo": "A casa",
+ "galeria_texto": "Um espaço confortável para você relaxar.",
+ "galeria": [
+  "photo-1585747860715-2ba37e788b70",
+  "photo-1621605815971-fbc98d665033",
+  "photo-1773904215697-e6c21fc27ac2",
+  "photo-1605497788044-5a32c7078486"
+ ],
+ "faq": [
+  [
+   "Preciso agendar?",
+   "Recomendamos agendar pelo WhatsApp para garantir o seu horário."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Prof. Luis Rosa, 204-B, Vila Itapura, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "8h30 às 20h"
+  ],
+  [
+   "Sábado",
+   "8h30 às 18h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Sua cadeira está esperando."
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "lorena-estevam",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dra. Lorena Estevam",
+ "marca_sub": "Cirurgiã-dentista",
+ "seo_titulo": "Dentista no Jardim Chapadão, Campinas",
+ "whatsapp": "19990084575",
+ "telefone": "(19) 99008-4575",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "24",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Dra.+Lorena+Estevam+Campinas",
+ "fatos": [],
+ "selo_texto": "CHAPADÃO  ·  CAMPINAS  ·  ODONTOLOGIA  ·  ",
+ "selo_letra": "LE",
+ "hero": {
+  "titulo": "Calma que faz diferença na cadeira do dentista.",
+  "texto": "Atendimento atencioso e explicações claras sobre cada procedimento, no Jardim Chapadão.",
+  "img": "photo-1758600588701-3aa5bb5d4e18",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Estética dental",
+   "texto": "Cuidados com o seu sorriso.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Orientação para manter tudo em dia.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  },
+  {
+   "nome": "Tratamentos especializados",
+   "texto": "Planejamento para cada caso.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  }
+ ],
+ "sobre": {
+  "titulo": "Tranquilidade do começo ao fim.",
+  "texto": [
+   "Cada procedimento é explicado com clareza, para você saber exatamente o que vai acontecer.",
+   "Um atendimento calmo e cuidadoso, que transmite segurança."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dra. Lorena Estevam",
+  "cargo": "Cirurgiã-dentista"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Professor Jorge Hennings, 755, Jardim Chapadão, Campinas, SP",
+ "horarios": [
+  [
+   "Atendimento",
+   "Com hora marcada pelo WhatsApp"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dra. Lorena Estevam, CRO-SP (número a confirmar)"
+}

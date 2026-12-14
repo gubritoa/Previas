@@ -1,0 +1,125 @@
+{
+ "slug": "sorri-sousas",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Sorri Sousas Dentistas",
+ "marca_sub": "Odontologia em Sousas",
+ "seo_titulo": "Dentista em Sousas, Campinas",
+ "whatsapp": "19996608848",
+ "telefone": "(19) 99660-8848",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "4,9",
+ "google_avaliacoes": "76",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Sorri+Sousas+Dentistas+Campinas",
+ "fatos": [],
+ "selo_texto": "SOUSAS  ·  CAMPINAS  ·  SORRI  ·  ",
+ "selo_letra": "S",
+ "hero": {
+  "titulo": "O dentista de confiança de Sousas.",
+  "texto": "Profissionais de alto nível e um atendimento carinhoso, da recepção ao procedimento, aqui em Sousas.",
+  "img": "photo-1567516364473-233c4b6fcfbe",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Estética dental",
+   "texto": "Cuidados para um sorriso bonito.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Orientação para a família toda.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  },
+  {
+   "nome": "Tratamentos especializados",
+   "texto": "Planejamento para cada caso.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  }
+ ],
+ "sobre": {
+  "titulo": "Carinho e atenção desde a recepção.",
+  "texto": [
+   "Na Sorri Sousas, cada paciente é recebido com simpatia e atendido com cuidado.",
+   "Uma equipe de profissionais qualificados, pertinho de você."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Equipe Sorri Sousas",
+  "cargo": "Odontologia"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Av. Dr. Antônio Carlos Couto de Barros, 1445, Sousas, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "9h às 18h"
+  ],
+  [
+   "Sábado",
+   "8h30 às 12h30"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "CRO-SP (a confirmar)"
+}

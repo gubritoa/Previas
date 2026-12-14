@@ -1,0 +1,125 @@
+{
+ "slug": "fabio-della-serra",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dr. Fábio Della Serra Amaral",
+ "marca_sub": "Cirurgia oral e extrações",
+ "seo_titulo": "Cirurgia oral e extração de siso em Campinas",
+ "whatsapp": "1932391571",
+ "telefone": "(19) 3239-1571",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "318",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Dr.+Fábio+Della+Serra+Amaral+Campinas",
+ "fatos": [],
+ "selo_texto": "GUANABARA  ·  CAMPINAS  ·  CIRURGIA  ·  ",
+ "selo_letra": "FA",
+ "hero": {
+  "titulo": "Extrações e cirurgias com segurança.",
+  "texto": "Especialista em extrações e cirurgia oral no Jardim Guanabara, inclusive nos casos que outros profissionais preferem não fazer.",
+  "img": "photo-1758600588701-3aa5bb5d4e18",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Extração de sisos",
+   "texto": "Inclusive casos complexos, com planejamento.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  },
+  {
+   "nome": "Cirurgia oral",
+   "texto": "Procedimentos com segurança e anestesia adequada.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Avaliação",
+   "texto": "Diagnóstico e plano explicados com calma.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Acompanhamento",
+   "texto": "Orientação no pós-operatório.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  }
+ ],
+ "sobre": {
+  "titulo": "Segurança nos casos mais difíceis.",
+  "texto": [
+   "Muitos pacientes chegam depois de ouvir que o seu caso era complicado demais. Aqui, cada caso é avaliado com cuidado.",
+   "Mais de 300 avaliações de pacientes no Google contam essa história."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dr. Fábio Della Serra Amaral",
+  "cargo": "Odontologia"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Atendem pelo WhatsApp?",
+   "Sim, agende pelo WhatsApp e evite esperar na linha."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Av. Barão de Itapura, 1518, 10º andar, sala 1009, Jardim Guanabara, Campinas, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "8h às 18h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dr. Fábio Della Serra Amaral, CRO-SP (número a confirmar)"
+}
