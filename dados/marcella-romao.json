@@ -1,0 +1,125 @@
+{
+ "slug": "marcella-romao",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dra. Marcella Romão",
+ "marca_sub": "Odontopediatria em Valinhos",
+ "seo_titulo": "Odontopediatra em Valinhos",
+ "whatsapp": "19982678676",
+ "telefone": "(19) 98267-8676",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "105",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Dra.+Marcella+Romão+Valinhos",
+ "fatos": [],
+ "selo_texto": "VALINHOS  ·  ODONTOPEDIATRIA  ·  ",
+ "selo_letra": "MR",
+ "hero": {
+  "titulo": "Carinho e paciência com os pequenos.",
+  "texto": "Odontopediatria no Centro de Valinhos, com um atendimento respeitoso que acompanha a criança por muitos anos.",
+  "img": "photo-1611690061822-b707a67bfebb",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Odontopediatria",
+   "texto": "Consultas tranquilas para as crianças.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Orientação para os pais e cuidados em casa.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Acompanhamento",
+   "texto": "Do primeiro dente à adolescência.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Tratamentos",
+   "texto": "Planejamento para cada caso.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  }
+ ],
+ "sobre": {
+  "titulo": "Paciente desde criança, e depois com os filhos.",
+  "texto": [
+   "Tem paciente que fez o tratamento com a Dra. Marcella dos 9 aos 20 anos e hoje leva a filha no mesmo consultório.",
+   "Carinho, paciência e respeito com as crianças, da recepção ao consultório."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dra. Marcella Romão",
+  "cargo": "Cirurgiã-dentista"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "A partir de que idade atendem?",
+   "Atendemos desde bem pequenos. Fale com a gente pelo WhatsApp."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Treze de Maio, 133, conjunto 62, Centro, Valinhos, SP",
+ "horarios": [
+  [
+   "Segunda a quinta",
+   "8h às 18h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dra. Marcella Romão, CRO-SP (número a confirmar)"
+}

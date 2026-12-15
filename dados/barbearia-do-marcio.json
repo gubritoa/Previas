@@ -1,0 +1,115 @@
+{
+ "slug": "barbearia-do-marcio",
+ "tipo": "barbearia",
+ "previa": true,
+ "nome": "Barbearia do Márcio",
+ "marca_sub": "Vila Aurora, Indaiatuba",
+ "seo_titulo": "Barbearia na Vila Aurora, Indaiatuba",
+ "whatsapp": "19989419025",
+ "telefone": "(19) 98941-9025",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar horário",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "sobre",
+   "A casa"
+  ],
+  [
+   "espaco",
+   "Ambiente"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "4,9",
+ "google_avaliacoes": "512",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Barbearia+do+Márcio+Indaiatuba",
+ "hero": {
+  "titulo": "Excelentes profissionais, cliente de casa.",
+  "texto": "Corte e barba na Vila Aurora, em Indaiatuba, com uma equipe que atende adultos e crianças com a mesma paciência.",
+  "img": "photo-1503951914875-452162b0f3f1",
+  "alt": "Barbearia"
+ },
+ "servicos_titulo": "Serviços",
+ "servicos_texto": "Agende pelo WhatsApp e garanta o seu horário.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "texto": "Na tesoura ou na máquina, com acabamento caprichado."
+  },
+  {
+   "nome": "Barba",
+   "texto": "Desenho, toalha quente e navalha."
+  },
+  {
+   "nome": "Corte e barba",
+   "texto": "O combo completo."
+  },
+  {
+   "nome": "Degradê",
+   "texto": "Do low ao high fade."
+  },
+  {
+   "nome": "Corte infantil",
+   "texto": "Paciência com os pequenos."
+  },
+  {
+   "nome": "Sobrancelha",
+   "texto": "Alinhamento para fechar o visual."
+  }
+ ],
+ "sobre": {
+  "titulo": "Mais de 500 avaliações e muitas voltas.",
+  "texto": [
+   "Na Barbearia do Márcio, cada barbeiro da equipe faz um trabalho caprichado.",
+   "Atendemos crianças com paciência, então dá para trazer a família toda."
+  ],
+  "img": "photo-1657105052497-f996284ffff8",
+  "alt": "Barbeiro trabalhando"
+ },
+ "diferenciais": [
+  "Aberta de segunda a sábado",
+  "Atende crianças",
+  "Equipe experiente"
+ ],
+ "galeria_titulo": "A casa",
+ "galeria_texto": "Um espaço confortável para você relaxar.",
+ "galeria": [
+  "photo-1585747860715-2ba37e788b70",
+  "photo-1621605815971-fbc98d665033",
+  "photo-1773904215697-e6c21fc27ac2",
+  "photo-1605497788044-5a32c7078486"
+ ],
+ "faq": [
+  [
+   "Preciso agendar?",
+   "Recomendamos agendar pelo WhatsApp para garantir o seu horário."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Padre Bento Pacheco, 2366, Vila Aurora, Indaiatuba, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "8h às 19h"
+  ],
+  [
+   "Sábado",
+   "8h às 17h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Sua cadeira está esperando."
+ }
+}

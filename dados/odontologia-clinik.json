@@ -1,0 +1,129 @@
+{
+ "slug": "odontologia-clinik",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Odontologia Clinik",
+ "marca_sub": "Odontologia no Jardim Bandeiras",
+ "seo_titulo": "Dentista no Jardim Bandeiras, Jundiaí",
+ "whatsapp": "11974815577",
+ "telefone": "(11) 97481-5577",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "166",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Odontologia+Clinik+Jundiaí",
+ "fatos": [],
+ "selo_texto": "JUNDIAÍ  ·  CLINIK  ·  ODONTOLOGIA  ·  ",
+ "selo_letra": "C",
+ "hero": {
+  "titulo": "Para quem quer perder o medo de dentista.",
+  "texto": "Uma clínica limpa e agradável no Jardim Bandeiras, em Jundiaí, com profissionais cuidadosos que atendem a família toda.",
+  "img": "photo-1644335326474-544fbcf8855f",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Estética dental",
+   "texto": "Cuidados para um sorriso bonito e natural.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Prevenção",
+   "texto": "Orientação para a família toda.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  },
+  {
+   "nome": "Tratamentos especializados",
+   "texto": "Planejamento para cada caso.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  }
+ ],
+ "sobre": {
+  "titulo": "Cuidado que vira confiança.",
+  "texto": [
+   "Na Clinik, cada paciente é atendido com atenção e profissionalismo, inclusive quem chega com medo de dentista.",
+   "Muitos pacientes trazem os filhos depois, e isso diz muito sobre o atendimento."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Equipe Clinik",
+  "cargo": "Odontologia"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Atendem crianças?",
+   "Sim, atendemos a família toda."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Joséfa Pícolo, 12, sala 11, Jardim Bandeiras, Jundiaí, SP",
+ "horarios": [
+  [
+   "Segunda, terça, quinta e sexta",
+   "8h30 às 12h e 14h às 19h"
+  ],
+  [
+   "Quarta",
+   "14h às 19h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "CRO-SP (a confirmar)"
+}

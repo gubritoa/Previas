@@ -1,0 +1,115 @@
+{
+ "slug": "barbearia-montoya",
+ "tipo": "barbearia",
+ "previa": true,
+ "nome": "Barbearia Montoya",
+ "marca_sub": "Jardim Morada do Sol, Indaiatuba",
+ "seo_titulo": "Barbearia no Jardim Morada do Sol, Indaiatuba",
+ "whatsapp": "19971091510",
+ "telefone": "(19) 97109-1510",
+ "instagram": "",
+ "wa_msg": "agendar um horário.",
+ "cta": "Agendar horário",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "sobre",
+   "A casa"
+  ],
+  [
+   "espaco",
+   "Ambiente"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "5,0",
+ "google_avaliacoes": "222",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Barbearia+Montoya+Indaiatuba",
+ "hero": {
+  "titulo": "Corte bem feito, com qualquer barbeiro.",
+  "texto": "Corte e barba no Jardim Morada do Sol, com preço justo e horário até as 20h, inclusive aos sábados.",
+  "img": "photo-1621605815971-fbc98d665033",
+  "alt": "Barbearia"
+ },
+ "servicos_titulo": "Serviços",
+ "servicos_texto": "Agende pelo WhatsApp e garanta o seu horário.",
+ "servicos": [
+  {
+   "nome": "Corte",
+   "texto": "Na tesoura ou na máquina, com acabamento caprichado."
+  },
+  {
+   "nome": "Barba",
+   "texto": "Desenho, toalha quente e navalha."
+  },
+  {
+   "nome": "Corte e barba",
+   "texto": "O combo completo."
+  },
+  {
+   "nome": "Degradê",
+   "texto": "Do low ao high fade."
+  },
+  {
+   "nome": "Corte infantil",
+   "texto": "Paciência com os pequenos."
+  },
+  {
+   "nome": "Sobrancelha",
+   "texto": "Alinhamento para fechar o visual."
+  }
+ ],
+ "sobre": {
+  "titulo": "Equipe bem treinada, ambiente caprichado.",
+  "texto": [
+   "Na Montoya, o trabalho é bem feito independente do barbeiro que você marcar.",
+   "Ambiente limpo e organizado, produtos de qualidade e preço justo."
+  ],
+  "img": "photo-1657105052497-f996284ffff8",
+  "alt": "Barbeiro trabalhando"
+ },
+ "diferenciais": [
+  "Aberta de segunda a sábado",
+  "Até as 20h",
+  "Preço justo"
+ ],
+ "galeria_titulo": "A casa",
+ "galeria_texto": "Um espaço confortável para você relaxar.",
+ "galeria": [
+  "photo-1585747860715-2ba37e788b70",
+  "photo-1621605815971-fbc98d665033",
+  "photo-1773904215697-e6c21fc27ac2",
+  "photo-1605497788044-5a32c7078486"
+ ],
+ "faq": [
+  [
+   "Preciso agendar?",
+   "Recomendamos agendar pelo WhatsApp para garantir o seu horário."
+  ],
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua José da Silva Maciel, 954, Jardim Morada do Sol, Indaiatuba, SP",
+ "horarios": [
+  [
+   "Segunda a quinta",
+   "9h às 20h"
+  ],
+  [
+   "Sexta e sábado",
+   "7h às 20h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Sua cadeira está esperando."
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "giovana-sacilotto",
+ "tipo": "odonto",
+ "previa": true,
+ "nome": "Dra. Giovana Sacilotto",
+ "marca_sub": "Cirurgia e implantes em Americana",
+ "seo_titulo": "Extração de siso e implantes em Americana",
+ "whatsapp": "19971167002",
+ "telefone": "(19) 97116-7002",
+ "instagram": "",
+ "wa_msg": "agendar uma consulta.",
+ "cta": "Agendar consulta",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Tratamentos"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "consulta",
+   "Como agendar"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "google_nota": "4,9",
+ "google_avaliacoes": "116",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Dra.+Giovana+Sacilotto+Americana",
+ "fatos": [],
+ "selo_texto": "AMERICANA  ·  CIRURGIA  ·  IMPLANTES  ·  ",
+ "selo_letra": "GS",
+ "hero": {
+  "titulo": "Extrações e implantes com tranquilidade.",
+  "texto": "Extrações, sisos e implantes no Parque Nova Carioba, em Americana, com acompanhamento cuidadoso até o pós-operatório.",
+  "img": "photo-1758600588701-3aa5bb5d4e18",
+  "alt": "Imagem ilustrativa de sorriso"
+ },
+ "servicos_titulo": "Tratamentos",
+ "servicos_texto": "Cada caso começa por uma avaliação, com o plano explicado em detalhes.",
+ "servicos": [
+  {
+   "nome": "Extração de sisos",
+   "texto": "Planejamento e cuidado do início ao fim.",
+   "img": "photo-1644335326474-544fbcf8855f"
+  },
+  {
+   "nome": "Implantes",
+   "texto": "Reabilitação com acompanhamento próximo.",
+   "img": "photo-1677026010083-78ec7f1b84ed"
+  },
+  {
+   "nome": "Clínico geral",
+   "texto": "Check-up, limpeza e restaurações.",
+   "img": "photo-1606811971618-4486d14f3f99"
+  },
+  {
+   "nome": "Pós-operatório",
+   "texto": "Orientação clara para a recuperação.",
+   "img": "photo-1611690061822-b707a67bfebb"
+  }
+ ],
+ "sobre": {
+  "titulo": "Atenção do primeiro momento ao pós-operatório.",
+  "texto": [
+   "A Dra. Giovana acompanha cada paciente de perto, para que a cirurgia e a recuperação sejam tranquilas.",
+   "Muitos pacientes chegam com medo da extração e saem recomendando."
+  ],
+  "img": "photo-1665231795856-769fb08a90bc",
+  "alt": "Consultório odontológico",
+  "nome": "Dra. Giovana Sacilotto",
+  "cargo": "Cirurgiã-dentista"
+ },
+ "passos_titulo": "Como é a primeira consulta",
+ "passos_texto": "Sem surpresas: você sabe o que vai acontecer em cada etapa.",
+ "passos": [
+  {
+   "titulo": "Agendamento pelo WhatsApp",
+   "texto": "Escolha o melhor dia e horário."
+  },
+  {
+   "titulo": "Avaliação",
+   "texto": "Exame e conversa sem pressa sobre o que você precisa."
+  },
+  {
+   "titulo": "Plano de tratamento",
+   "texto": "Você recebe as opções, os prazos e os valores."
+  }
+ ],
+ "galeria_titulo": "O consultório",
+ "galeria_texto": "Um ambiente tranquilo e bem equipado.",
+ "galeria": [
+  "photo-1781513144825-aa1e284c5950",
+  "photo-1731514721772-329626f84c8b",
+  "photo-1648775507324-b48dd3791fa5"
+ ],
+ "faq": [
+  [
+   "Quais formas de pagamento vocês aceitam?",
+   "Consulte as condições pelo WhatsApp."
+  ]
+ ],
+ "endereco": "Rua Anna Canciani Giordano, 226, Parque Nova Carioba, Americana, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "8h às 18h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu próximo check-up começa aqui.",
+  "texto": "Agende pelo WhatsApp.",
+  "img": "photo-1677026010083-78ec7f1b84ed"
+ },
+ "responsavel_tecnico": "Dra. Giovana Sacilotto, CRO-SP (número a confirmar)"
+}
