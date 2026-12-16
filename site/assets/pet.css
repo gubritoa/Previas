@@ -1,0 +1,51 @@
+/* ===== Modelo Pet shop / Veterinária ===== */
+.t-pet{--bg:#FBF6EC;--surface:#F3EBDA;--ink:#25302E;--muted:#667370;--accent:#1B7F72;--accent-2:#14675C;--on-accent:#fff;--line:#E6DCC8;--line-strong:#CDBE9F;--ph:#E2D5B8;--band:#1E3B37;--on-band:#FBF6EC;--sun:#F2B544;
+  --f-display:"Fraunces",Georgia,serif;--f-body:"DM Sans",system-ui,sans-serif;--w-display:600;--ls-display:-0.02em;--r-img:28px;--r-btn:999px}
+.t-pet .brand b{font-weight:700}
+.p-hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(40px,6vw,80px) 0}
+.p-hero{padding:0;overflow:hidden}
+.p-hero h1{font-size:clamp(46px,6.4vw,92px);line-height:.98;margin-bottom:24px}
+.p-hero .lead{font-size:19px;color:var(--muted);max-width:46ch}
+.p-hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.p-hero .frame{position:relative}
+.p-hero .frame .ph{aspect-ratio:4/5;border-radius:999px 999px var(--r-img) var(--r-img);overflow:hidden}
+.p-hero .frame img{width:100%;height:100%;object-fit:cover}
+.p-hero .frame::before{content:"";position:absolute;width:46%;aspect-ratio:1;border-radius:50%;background:var(--sun);right:-6%;bottom:-5%;z-index:-1}
+.p-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.p-badges span{background:var(--surface);border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-size:14.5px;font-weight:500}
+.p-badges b{color:var(--accent)}
+@media (max-width:860px){.p-hero .wrap{grid-template-columns:1fr}.p-hero .frame .ph{aspect-ratio:1/1}}
+.p-svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.p-card{background:#fff;border:1px solid var(--line);border-radius:var(--r-img);overflow:hidden;display:flex;flex-direction:column}
+.p-card .img{aspect-ratio:4/3;overflow:hidden}
+.p-card .img img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.p-card:hover .img img{transform:scale(1.04)}
+.p-card div.t{padding:22px 24px 26px}
+.p-card h3{font-size:27px;margin-bottom:8px}
+.p-card p{margin:0;color:var(--muted);font-size:15.5px}
+@media (max-width:900px){.p-svc{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.p-svc{grid-template-columns:1fr}}
+.p-about{background:var(--surface)}
+.p-about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,88px);align-items:center}
+.p-about .img{aspect-ratio:1/1;overflow:hidden;border-radius:var(--r-img) var(--r-img) 200px var(--r-img)}
+.p-about .img img{width:100%;height:100%;object-fit:cover}
+.p-about h2{font-size:clamp(36px,4.6vw,60px);margin-bottom:20px}
+.p-about p{color:var(--muted)}
+.p-about ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.p-about li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.p-about li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/70% no-repeat}
+@media (max-width:860px){.p-about .wrap{grid-template-columns:1fr}}
+.p-steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.p-steps li{counter-increment:s;background:var(--surface);border-radius:var(--r-img);padding:30px}
+.p-steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sun);font-family:var(--f-display);font-weight:700;font-size:22px;margin-bottom:18px}
+.p-steps h3{font-size:26px;margin-bottom:8px}
+.p-steps p{color:var(--muted);margin:0;font-size:15.5px}
+@media (max-width:760px){.p-steps ol{grid-template-columns:1fr}}
+.p-gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px;grid-auto-rows:280px}
+.p-gal figure{margin:0;overflow:hidden;border-radius:var(--r-img)}
+.p-gal img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.p-gal{grid-template-columns:1fr 1fr}.p-gal figure:first-child{grid-column:span 2}}
+.p-cta{background:var(--band);color:var(--on-band);text-align:center}
+.p-cta h2{font-size:clamp(38px,5.6vw,76px);max-width:16ch;margin:0 auto 30px}
+.p-cta .btn{background:var(--sun);border-color:var(--sun);color:#25302E}
+.p-cta .btn:hover{background:#fff;border-color:#fff}

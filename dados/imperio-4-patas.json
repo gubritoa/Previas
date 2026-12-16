@@ -1,0 +1,122 @@
+{
+ "slug": "imperio-4-patas",
+ "tipo": "pet",
+ "previa": true,
+ "nome": "Império 4 Patas",
+ "marca_sub": "Estética animal em Hortolândia",
+ "seo_titulo": "Pet shop em Hortolândia",
+ "whatsapp": "19971576133",
+ "telefone": "(19) 97157-6133",
+ "instagram": "",
+ "wa_msg": "agendar um horário para o meu pet.",
+ "cta": "Agendar pelo WhatsApp",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "duvidas",
+   "Dúvidas"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "hero": {
+  "titulo": "Estética animal com todo o cuidado.",
+  "texto": "Banho, tosa e cuidados no Jardim Santana, em Hortolândia, com atendimento atencioso para o seu pet.",
+  "img": "photo-1534361960057-19889db9621e",
+  "alt": "Cachorro feliz"
+ },
+ "fatos": [],
+ "servicos_titulo": "Cuidado para o seu pet",
+ "servicos_texto": "Serviços para deixar o seu melhor amigo bem cuidado.",
+ "servicos": [
+  {
+   "nome": "Banho e tosa",
+   "texto": "Higiene e cuidado com carinho e paciência com cada pet.",
+   "img": "photo-1561037404-61cd46aa615b"
+  },
+  {
+   "nome": "Ração e acessórios",
+   "texto": "Alimentação, brinquedos e tudo para o dia a dia.",
+   "img": "photo-1588943211346-0908a1fb0b01"
+  },
+  {
+   "nome": "Cuidados e higiene",
+   "texto": "Unhas, ouvidos e escovação para o conforto do seu pet.",
+   "img": "photo-1772437883387-8076cf660c65"
+  }
+ ],
+ "sobre": {
+  "titulo": "Cuidado de quem ama bicho.",
+  "texto": [
+   "Na Império 4 Patas, o seu pet é recebido com atenção, e a equipe cuida de cada detalhe.",
+   "Agende pelo WhatsApp e escolha o melhor dia."
+  ],
+  "img": "photo-1537151608828-ea2b11777ee8",
+  "alt": "Filhote de cachorro"
+ },
+ "diferenciais": [
+  "Atendimento com hora marcada, sem fila",
+  "Produtos e cuidados adequados a cada pet",
+  "Aviso pelo WhatsApp quando o pet estiver pronto"
+ ],
+ "passos_titulo": "Como agendar",
+ "passos_texto": "Rápido, pelo WhatsApp.",
+ "passos": [
+  {
+   "titulo": "Chame no WhatsApp",
+   "texto": "Conte o porte e a raça do seu pet."
+  },
+  {
+   "titulo": "Escolha o horário",
+   "texto": "Combinamos o melhor dia e horário para vocês."
+  },
+  {
+   "titulo": "Busque seu pet",
+   "texto": "Avisamos quando ele estiver pronto e cheiroso."
+  }
+ ],
+ "galeria_titulo": "Nossos clientes de patas",
+ "galeria_texto": "Imagens ilustrativas. Na versão final, entram fotos dos pets atendidos.",
+ "galeria": [
+  "photo-1510771463146-e89e6e86560e",
+  "photo-1561037404-61cd46aa615b",
+  "photo-1548199973-03cce0bbc87b"
+ ],
+ "faq": [
+  [
+   "Preciso agendar?",
+   "Recomendamos agendar pelo WhatsApp para garantir o seu horário."
+  ],
+  [
+   "Atendem todos os portes?",
+   "Pergunte pelo WhatsApp para confirmar o atendimento do seu pet."
+  ]
+ ],
+ "endereco": "R. Alençar Leite, 180, Jardim Santana, Hortolândia, SP",
+ "horarios": [
+  [
+   "Terça a sexta",
+   "9h às 18h"
+  ],
+  [
+   "Sábado",
+   "8h30 às 16h30"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu pet merece esse cuidado."
+ },
+ "google_nota": "4,8",
+ "google_avaliacoes": "108",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Império+4+Patas+Hortolândia"
+}

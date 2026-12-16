@@ -192,6 +192,109 @@
 </section>
 {% endif %}
 
+{# ================= OFICINA ================= #}
+{% if familia == "oficina" %}
+<section class="o-hero">
+  <img src="{{ img(d.hero.img, 2000) }}" alt="{{ d.hero.alt }}" fetchpriority="high">
+  <div class="wrap">
+    <h1 class="hero-anim">{{ d.hero.titulo }}</h1>
+    <p class="lead">{{ d.hero.texto }}</p>
+    <div class="ctas"><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a><a class="btn ghost" href="#servicos">Ver serviços</a></div>
+    <div class="o-facts">
+      {% if d.google_nota %}<div><strong>{{ d.google_nota }}</strong>nota no Google</div>{% endif %}
+      {% for v, l in d.fatos %}<div><strong>{{ v }}</strong>{{ l }}</div>{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="o-bar"><div class="wrap">{% for f in d.faixa %}<span>{{ f }}</span>{% endfor %}</div></section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.servicos_titulo }}</h2><p>{{ d.servicos_texto }}</p></div>
+    <div class="o-svc">{% for s in d.servicos %}
+      <div class="o-row"><div class="ico ph"><img src="{{ img(s.img, 200) }}" alt="" loading="lazy"></div><h3>{{ s.nome }}</h3><p>{{ s.texto }}</p></div>
+    {% endfor %}</div>
+  </div>
+</section>
+
+<section id="sobre" style="background:var(--surface)">
+  <div class="wrap o-split">
+    <div class="img ph"><img src="{{ img(d.sobre.img, 1000) }}" alt="{{ d.sobre.alt }}" loading="lazy"></div>
+    <div>
+      <h2>{{ d.sobre.titulo }}</h2>
+      {% for p in d.sobre.texto %}<p>{{ p }}</p>{% endfor %}
+      <ul>{% for item in d.diferenciais %}<li>{{ item }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="o-steps" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.passos_titulo }}</h2><p>{{ d.passos_texto }}</p></div>
+    <ol>{% for p in d.passos %}<li><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></li>{% endfor %}</ol>
+  </div>
+</section>
+
+<section id="espaco">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.galeria_titulo }}</h2><p>{{ d.galeria_texto }}</p></div>
+    <div class="o-gal">{% for g in d.galeria[:5] %}<figure class="ph"><img src="{{ img(g, 1200 if loop.first else 700) }}" alt="Trabalho na {{ d.nome }}" loading="lazy"></figure>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+
+{# ================= PET ================= #}
+{% if familia == "pet" %}
+<section class="p-hero">
+  <div class="wrap">
+    <div class="hero-anim">
+      <h1>{{ d.hero.titulo }}</h1>
+      <p class="lead">{{ d.hero.texto }}</p>
+      <div class="ctas"><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a><a class="btn ghost" href="#servicos">Ver serviços</a></div>
+      <div class="p-badges">
+        {% if d.google_nota %}<span><b>{{ d.google_nota }}</b> no Google</span>{% endif %}
+        {% for v, l in d.fatos %}<span><b>{{ v }}</b> {{ l }}</span>{% endfor %}
+      </div>
+    </div>
+    <div class="frame"><div class="ph"><img src="{{ img(d.hero.img, 1000) }}" alt="{{ d.hero.alt }}" fetchpriority="high"></div></div>
+  </div>
+</section>
+
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.servicos_titulo }}</h2><p>{{ d.servicos_texto }}</p></div>
+    <div class="p-svc">{% for s in d.servicos %}
+      <article class="p-card"><div class="img ph"><img src="{{ img(s.img, 700) }}" alt="{{ s.nome }}" loading="lazy"></div><div class="t"><h3>{{ s.nome }}</h3><p>{{ s.texto }}</p></div></article>
+    {% endfor %}</div>
+  </div>
+</section>
+
+<section class="p-about" id="sobre">
+  <div class="wrap">
+    <div class="img ph"><img src="{{ img(d.sobre.img, 900) }}" alt="{{ d.sobre.alt }}" loading="lazy"></div>
+    <div>
+      <h2>{{ d.sobre.titulo }}</h2>
+      {% for p in d.sobre.texto %}<p>{{ p }}</p>{% endfor %}
+      <ul>{% for item in d.diferenciais %}<li>{{ item }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+
+<section class="p-steps" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.passos_titulo }}</h2><p>{{ d.passos_texto }}</p></div>
+    <ol>{% for p in d.passos %}<li><h3>{{ p.titulo }}</h3><p>{{ p.texto }}</p></li>{% endfor %}</ol>
+  </div>
+</section>
+
+<section id="espaco" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>{{ d.galeria_titulo }}</h2><p>{{ d.galeria_texto }}</p></div>
+    <div class="p-gal">{% for g in d.galeria[:3] %}<figure class="ph"><img src="{{ img(g, 1000 if loop.first else 700) }}" alt="Pets atendidos na {{ d.nome }}" loading="lazy"></figure>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+
 {# ================= COMUM ================= #}
 <section id="duvidas" {% if familia != "clinica" %}style="background:var(--surface)"{% endif %}>
   <div class="wrap">
@@ -219,6 +322,10 @@
 <section class="c-cta"><img src="{{ img(d.cta_final.img, 1800) }}" alt="" loading="lazy"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><p>{{ d.cta_final.texto }}</p><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
 {% elif familia == "barbearia" %}
 <section class="b-cta"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
+{% elif familia == "oficina" %}
+<section class="o-cta"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
+{% elif familia == "pet" %}
+<section class="p-cta"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
 {% else %}
 <section class="m-cta"><div class="wrap"><h2>{{ d.cta_final.titulo }}</h2><a class="btn" href="{{ wa }}" target="_blank" rel="noopener">{{ wa_icon }}{{ d.cta }}</a></div></section>
 {% endif %}

@@ -11,7 +11,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CONFIG = json.loads((RAIZ / "gerador" / "config.json").read_text(encoding="utf-8"))
-FAMILIA = {"estetica": "clinica", "odonto": "clinica", "barbearia": "barbearia", "marcenaria": "marcenaria"}
+FAMILIA = {"estetica": "clinica", "odonto": "clinica", "barbearia": "barbearia", "marcenaria": "marcenaria", "oficina": "oficina", "pet": "pet"}
 
 def img(ref, w):
     if ref.startswith(("http://", "https://", "/")):
