@@ -1,0 +1,122 @@
+{
+ "slug": "clubinho-pet-mooca",
+ "tipo": "pet",
+ "previa": true,
+ "nome": "Clubinho Pet Mooca",
+ "marca_sub": "Pet shop, Alto da Mooca",
+ "seo_titulo": "Pet shop em São Paulo",
+ "whatsapp": "11940427117",
+ "telefone": "(11) 94042-7117",
+ "instagram": "",
+ "wa_msg": "agendar um horário para o meu pet.",
+ "cta": "Agendar pelo WhatsApp",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "sobre",
+   "Sobre"
+  ],
+  [
+   "duvidas",
+   "Dúvidas"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "hero": {
+  "titulo": "Banho, tosa e spa para o seu pet.",
+  "texto": "Atendimento carinhoso no Alto da Mooca, com tutores que recomendam.",
+  "img": "photo-1534361960057-19889db9621e",
+  "alt": "Cachorro feliz"
+ },
+ "fatos": [],
+ "servicos_titulo": "Cuidado para o seu pet",
+ "servicos_texto": "Serviços para deixar o seu melhor amigo bem cuidado.",
+ "servicos": [
+  {
+   "nome": "Banho e tosa",
+   "texto": "Higiene e cuidado com carinho e paciência com cada pet.",
+   "img": "photo-1561037404-61cd46aa615b"
+  },
+  {
+   "nome": "Ração e acessórios",
+   "texto": "Alimentação, brinquedos e tudo para o dia a dia.",
+   "img": "photo-1588943211346-0908a1fb0b01"
+  },
+  {
+   "nome": "Cuidados e higiene",
+   "texto": "Unhas, ouvidos e escovação para o conforto do seu pet.",
+   "img": "photo-1772437883387-8076cf660c65"
+  }
+ ],
+ "sobre": {
+  "titulo": "Spa e carinho.",
+  "texto": [
+   "Os tutores do Clubinho Pet destacam o atendimento carinhoso da equipe e o spa.",
+   "Agende pelo WhatsApp."
+  ],
+  "img": "photo-1537151608828-ea2b11777ee8",
+  "alt": "Filhote de cachorro"
+ },
+ "diferenciais": [
+  "Atendimento com hora marcada, sem fila",
+  "Produtos e cuidados adequados a cada pet",
+  "Aviso pelo WhatsApp quando o pet estiver pronto"
+ ],
+ "passos_titulo": "Como agendar",
+ "passos_texto": "Rápido, pelo WhatsApp.",
+ "passos": [
+  {
+   "titulo": "Chame no WhatsApp",
+   "texto": "Conte o porte e a raça do seu pet."
+  },
+  {
+   "titulo": "Escolha o horário",
+   "texto": "Combinamos o melhor dia e horário para vocês."
+  },
+  {
+   "titulo": "Busque seu pet",
+   "texto": "Avisamos quando ele estiver pronto e cheiroso."
+  }
+ ],
+ "galeria_titulo": "Nossos clientes de patas",
+ "galeria_texto": "Imagens ilustrativas. Na versão final, entram fotos dos pets atendidos.",
+ "galeria": [
+  "photo-1510771463146-e89e6e86560e",
+  "photo-1561037404-61cd46aa615b",
+  "photo-1548199973-03cce0bbc87b"
+ ],
+ "faq": [
+  [
+   "Preciso agendar?",
+   "Recomendamos agendar pelo WhatsApp para garantir o seu horário."
+  ],
+  [
+   "Atendem todos os portes?",
+   "Pergunte pelo WhatsApp para confirmar o atendimento do seu pet."
+  ]
+ ],
+ "endereco": "R. São Nicásio, 456, Alto da Mooca, São Paulo, SP",
+ "horarios": [
+  [
+   "Terça a sexta",
+   "9h às 18h"
+  ],
+  [
+   "Sábado",
+   "8h às 15h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu pet merece esse cuidado."
+ },
+ "google_nota": "5,0",
+ "google_avaliacoes": "19",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Clubinho+Pet+Mooca+São+Paulo"
+}

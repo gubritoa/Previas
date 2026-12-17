@@ -1,0 +1,140 @@
+{
+ "slug": "santana-car-mecanica",
+ "tipo": "oficina",
+ "previa": true,
+ "nome": "Santana Car Mecânica Automotiva",
+ "marca_sub": "Oficina mecânica, Tucuruvi",
+ "seo_titulo": "Oficina mecânica em São Paulo",
+ "whatsapp": "11975973227",
+ "telefone": "(11) 97597-3227",
+ "instagram": "",
+ "wa_msg": "agendar um serviço para o meu carro.",
+ "cta": "Agendar pelo WhatsApp",
+ "cta_curto": "Agendar",
+ "menu": [
+  [
+   "servicos",
+   "Serviços"
+  ],
+  [
+   "como-funciona",
+   "Como funciona"
+  ],
+  [
+   "duvidas",
+   "Dúvidas"
+  ],
+  [
+   "contato",
+   "Contato"
+  ]
+ ],
+ "hero": {
+  "titulo": "Ótimo atendimento, preço justo.",
+  "texto": "Oficina no Tucuruvi, com profissional de confiança e preço justo, segundo clientes.",
+  "img": "photo-1723099971299-3789db53604c",
+  "alt": "Carro elevado em oficina mecânica"
+ },
+ "faixa": [
+  "Orçamento antes de começar",
+  "Serviço explicado ao cliente",
+  "Atendimento pelo WhatsApp"
+ ],
+ "fatos": [
+  [
+   "Seg a sex",
+   "8h às 18h"
+  ]
+ ],
+ "servicos_titulo": "O que fazemos",
+ "servicos_texto": "Do básico da revisão ao reparo mais pesado, com o serviço explicado antes de ser feito.",
+ "servicos": [
+  {
+   "nome": "Revisão e manutenção",
+   "texto": "Óleo, filtros, correias e itens de segurança conferidos.",
+   "img": "photo-1631720040176-0d789a643a78"
+  },
+  {
+   "nome": "Freios e suspensão",
+   "texto": "Pastilhas, discos, amortecedores e alinhamento da parte de baixo do carro.",
+   "img": "photo-1619505372149-07875c35b313"
+  },
+  {
+   "nome": "Motor e injeção",
+   "texto": "Diagnóstico de falhas, troca de peças e regulagem.",
+   "img": "photo-1619642751034-765dfdf7c58e"
+  },
+  {
+   "nome": "Elétrica e bateria",
+   "texto": "Partida, iluminação, alternador e bateria testados.",
+   "img": "photo-1771340012319-0b4fca008b54"
+  },
+  {
+   "nome": "Ar-condicionado e arrefecimento",
+   "texto": "Para o carro não ferver e o ar gelar de novo.",
+   "img": "photo-1637640125496-31852f042a60"
+  }
+ ],
+ "sobre": {
+  "titulo": "Atendimento que gera confiança.",
+  "texto": [
+   "Os clientes da Santana Car destacam o ótimo atendimento, o preço justo e a confiança no profissional.",
+   "Chame no WhatsApp."
+  ],
+  "img": "photo-1728474751252-9c085659f6ab",
+  "alt": "Mecânico trabalhando no motor de um carro"
+ },
+ "diferenciais": [
+  "Você sabe o que será feito e quanto custa antes de começar",
+  "Prazo combinado e aviso no WhatsApp quando o carro estiver pronto",
+  "Atendimento direto, sem rodeio"
+ ],
+ "passos_titulo": "Como funciona",
+ "passos_texto": "Sem surpresa na hora de pagar.",
+ "passos": [
+  {
+   "titulo": "Você chama no WhatsApp",
+   "texto": "Conta o que o carro está apresentando e combina o melhor horário."
+  },
+  {
+   "titulo": "Avaliamos e orçamos",
+   "texto": "Diagnóstico do carro e orçamento explicado, para você aprovar antes."
+  },
+  {
+   "titulo": "Serviço e retirada",
+   "texto": "Executamos o combinado e avisamos quando o carro estiver pronto."
+  }
+ ],
+ "galeria_titulo": "Por dentro da oficina",
+ "galeria_texto": "Imagens ilustrativas. Na versão final, entram fotos da sua oficina.",
+ "galeria": [
+  "photo-1723099971299-3789db53604c",
+  "photo-1619642751034-765dfdf7c58e",
+  "photo-1631720040176-0d789a643a78",
+  "photo-1637640125496-31852f042a60",
+  "photo-1771340012319-0b4fca008b54"
+ ],
+ "faq": [
+  [
+   "Posso levar o carro sem agendar?",
+   "O ideal é chamar antes no WhatsApp para garantir o horário, mas avaliamos o que for possível."
+  ],
+  [
+   "Vocês passam o orçamento antes?",
+   "Sim. O serviço só começa depois da sua aprovação."
+  ]
+ ],
+ "endereco": "Av. Cel. Sezefredo Fagundes, 3216, Tucuruvi, São Paulo, SP",
+ "horarios": [
+  [
+   "Segunda a sexta",
+   "8h às 18h"
+  ]
+ ],
+ "cta_final": {
+  "titulo": "Seu carro em boas mãos."
+ },
+ "google_nota": "4,8",
+ "google_avaliacoes": "25",
+ "google_url": "https://www.google.com/maps/search/?api=1&query=Santana+Car+Mecânica+Automotiva+São+Paulo"
+}
