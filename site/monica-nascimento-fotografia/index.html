@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mônica Nascimento Fotografia | Ensaios de gestante, smash the cake e família em São Paulo</title>
+<meta name="description" content="Ensaios de gestante, smash the cake, bebês e família com cenários cuidados em estúdio na Vila Palmeiras, São Paulo.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Mônica Nascimento Fotografia">
+<meta property="og:description" content="Ensaios de gestante, smash the cake e família, com atenção aos detalhes.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22?auto=format&fit=crop&w=1200&q=75">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --plum:#3b1f3f; --plum-2:#51294f; --blush:#f7e3e6; --rose:#d98ba0; --sage:#b9cbb5; --gold:#e8c27a; --white:#fffdfd; --ink:#2a1630; --soft:#6d5870;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',system-ui,sans-serif;font-weight:400;color:var(--ink);background:var(--white);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Gloock',Georgia,serif;font-weight:400;line-height:1.1}
+.wrap{width:min(1140px,92%);margin-inline:auto}
+.preview-bar{background:var(--gold);color:var(--plum);font-size:13px;font-weight:500;text-align:center;padding:8px 14px}
+
+.site-header{position:sticky;top:0;z-index:20;background:rgba(59,31,63,.96);color:#fff}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.brand{text-decoration:none;font-family:'Gloock',serif;font-size:21px}
+.nav{display:flex;gap:28px}
+.nav a{text-decoration:none;font-size:15px;color:#e8d6ea}
+.nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--plum);text-decoration:none;font-weight:600;padding:13px 26px;border-radius:4px;transition:background .2s;font-size:16px}
+.btn:hover{background:#f2d391}
+.btn svg{width:20px;height:20px}
+.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.btn.line:hover{background:rgba(255,255,255,.12)}
+.btn.dark{background:var(--plum);color:#fff}
+.btn.dark:hover{background:var(--plum-2)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+
+/* hero */
+.hero{background:var(--plum);color:#fff}
+.hero .grid{display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.hero .txt{padding:72px max(4vw,32px) 72px max(4vw,calc((100vw - 1140px)/2));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(38px,5vw,64px);max-width:11em}
+.hero p{font-size:19px;font-weight:300;color:#e8d6ea;margin:24px 0 32px;max-width:28em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero .rate{margin-top:40px;display:flex;align-items:center;gap:14px;font-size:15px;color:#e8d6ea}
+.hero .rate strong{font-family:'Gloock',serif;font-size:40px;color:var(--gold);font-weight:400}
+.hero .pic{position:relative;overflow:hidden}
+.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+section{padding:90px 0}
+.sec-head{max-width:620px;margin-bottom:50px}
+.sec-head h2{font-size:clamp(30px,4vw,46px)}
+.sec-head p{color:var(--soft);margin-top:14px}
+
+/* ensaios: linhas editoriais */
+.ensaios .row{display:grid;grid-template-columns:1fr 1.2fr;gap:54px;align-items:center;margin-bottom:64px}
+.ensaios .row:nth-child(even){grid-template-columns:1.2fr 1fr}
+.ensaios .row:nth-child(even) .ph{order:2}
+.ensaios .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.ensaios h3{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+.ensaios p{color:var(--soft);max-width:30em}
+.ensaios .tag{display:inline-block;font-size:14px;color:var(--plum-2);background:var(--blush);padding:4px 14px;border-radius:999px;margin-bottom:14px}
+.ensaios .row:last-child{margin-bottom:0}
+
+/* galeria em colunas */
+.galeria{background:var(--blush)}
+.cols{columns:4;column-gap:14px}
+.cols img{width:100%;margin-bottom:14px;border-radius:4px;break-inside:avoid}
+.nota{font-size:14px;color:var(--soft);margin-top:18px}
+
+/* elogios */
+.elogios .lista{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #e6d3e8}
+.elogios .lista div{padding:34px 30px 8px 0}
+.elogios .lista h3{font-size:24px;margin-bottom:8px}
+.elogios .lista p{color:var(--soft);font-size:16px}
+
+/* contato */
+.contato{background:var(--sage);padding:0}
+.contato .grid{display:grid;grid-template-columns:1.1fr 1fr}
+.contato .l{padding:80px 6% 80px max(4vw,calc((100vw - 1140px)/2))}
+.contato h2{font-size:clamp(30px,4vw,46px);color:var(--plum)}
+.contato p{color:#3d4a3b;margin:14px 0 28px;max-width:28em}
+.contato .info{background:var(--plum);color:#fff;padding:80px max(4vw,32px);display:flex;flex-direction:column;justify-content:center;font-size:16.5px;line-height:1.7}
+.contato .info b{display:block;font-family:'Gloock',serif;font-weight:400;color:var(--gold);font-size:19px;margin-top:20px}
+.contato .info b:first-child{margin-top:0}
+.contato .info a{color:var(--gold)}
+footer{padding:28px 0 90px;font-size:14px;color:var(--soft);text-align:center}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:none;width:60px;height:60px;border-radius:50%;background:#25a35a;color:#fff;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.fab svg{width:30px;height:30px}
+
+@media (max-width:900px){
+  .nav{display:none}
+  .hero .grid,.contato .grid{grid-template-columns:1fr}
+  .hero .pic{height:340px;order:-1}
+  .hero .txt{padding:44px 6%}
+  .ensaios .row,.ensaios .row:nth-child(even){grid-template-columns:1fr;gap:22px;margin-bottom:48px}
+  .ensaios .row:nth-child(even) .ph{order:0}
+  .cols{columns:2}
+  .elogios .lista{grid-template-columns:1fr}
+  .contato .l{padding:56px 6%}
+  .contato .info{padding:48px 6%}
+  .fab{display:grid}
+  section{padding:62px 0}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero .pic img{animation:zoom 1.6s ease-out both}
+  @keyframes zoom{from{transform:scale(1.08);opacity:.6}to{transform:none;opacity:1}}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar">Prévia de demonstração feita para Mônica Nascimento Fotografia por Gustavo Brito. Fotos ilustrativas, serão trocadas pelas suas; textos podem ser ajustados.</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#inicio">Mônica Nascimento</a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#ensaios">Ensaios</a><a href="#galeria">Galeria</a><a href="#elogios">Por que escolher</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5511960552112?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20ensaios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Agendar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <div class="grid">
+    <div class="txt">
+      <h1>Momentos que merecem ser lembrados com carinho.</h1>
+      <p>Ensaios de gestante, smash the cake e família, feitos em estúdio com cenários pensados nos mínimos detalhes.</p>
+      <div class="ctas">
+        <a class="btn" href="https://wa.me/5511960552112?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20ensaio." target="_blank" rel="noopener">Agendar meu ensaio</a>
+        <a class="btn line" href="#galeria">Ver galeria</a>
+      </div>
+      <div class="rate"><strong>5,0</strong><span>nota no Google, com 19 avaliações de clientes</span></div>
+    </div>
+    <div class="pic"><img src="https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22?auto=format&fit=crop&w=1000&q=75" alt="Mãos em formato de coração sobre a barriga de gestante"></div>
+  </div>
+</section>
+
+<section class="ensaios" id="ensaios">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Ensaios para cada fase</h2>
+      <p>Do anúncio da chegada ao primeiro aninho, cada ensaio é combinado com você, do cenário às cores.</p>
+    </div>
+    <div class="row">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22?auto=format&fit=crop&w=900&q=75" alt="Gestante" loading="lazy"></div>
+      <div><span class="tag">Esperando o bebê</span><h3>Ensaio de gestante</h3><p>Um registro delicado desta espera, no seu ritmo, com cenário em estúdio e poses que deixam você à vontade.</p></div>
+    </div>
+    <div class="row">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1566004100631-35d015d6a491?auto=format&fit=crop&w=900&q=75" alt="Bebê sobre manta" loading="lazy"></div>
+      <div><span class="tag">Primeiro aninho</span><h3>Smash the cake</h3><p>Bolo, cores e muita diversão para celebrar o primeiro ano do seu pequeno. Paciência para o tempo dele.</p></div>
+    </div>
+    <div class="row">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=900&q=75" alt="Mãe abraçando o filho" loading="lazy"></div>
+      <div><span class="tag">Todos juntos</span><h3>Família e crianças</h3><p>Fotos naturais da família reunida, com a leveza de quem aproveita o momento.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="galeria" id="galeria">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Um pouco do trabalho</h2>
+      <p>Luz suave, detalhes cuidados e fotos de ótima qualidade.</p>
+    </div>
+    <div class="cols">
+      <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=600&q=75" alt="Bebê com roupinha de urso" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=600&q=75" alt="Família ao pôr do sol" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?auto=format&fit=crop&w=600&q=75" alt="Crianças fantasiadas" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=600&q=75" alt="Recém-nascido dormindo" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?auto=format&fit=crop&w=600&q=75" alt="Irmãos" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=600&q=75" alt="Mãe e filhos" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1566004100631-35d015d6a491?auto=format&fit=crop&w=600&q=75" alt="Bebê curioso" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=600&q=75" alt="Menino rindo" loading="lazy">
+    </div>
+    <p class="nota">Fotos ilustrativas da prévia. No site final entram os seus ensaios.</p>
+  </div>
+</section>
+
+<section class="elogios" id="elogios">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>O que as clientes mais valorizam</h2>
+      <p>Nota máxima no Google, com avaliações que falam do mesmo cuidado.</p>
+    </div>
+    <div class="lista">
+      <div><h3>Atenção aos detalhes</h3><p>Cenário, adereços e cores pensados para deixar o ensaio inesquecível.</p></div>
+      <div><h3>Paciência</h3><p>Tempo e calma para as crianças e para quem não está acostumada a posar.</p></div>
+      <div><h3>Qualidade nas fotos</h3><p>Imagens bem tratadas e nítidas, entregues com capricho.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="grid">
+    <div class="l">
+      <h2>Vamos marcar o seu ensaio?</h2>
+      <p>Chame no WhatsApp, conte qual fase você quer registrar e a Mônica apresenta as opções de cenário e data.</p>
+      <a class="btn dark" href="https://wa.me/5511960552112?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20ensaio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+    <div class="info">
+      <b>Estúdio</b>R. Antônio de Couros, 270<br>Vila Palmeiras, São Paulo - SP
+      <b>WhatsApp</b>(11) 96055-2112
+      <b>Mapa</b><a href="https://www.google.com/maps/search/?api=1&query=M%C3%B4nica+Nascimento+Fotografia+Vila+Palmeiras+S%C3%A3o+Paulo" target="_blank" rel="noopener">Abrir no Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Mônica Nascimento Fotografia. Prévia criada por Gustavo Brito.</div></footer>
+
+<a class="fab" href="https://wa.me/5511960552112" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+</body>
+</html>
