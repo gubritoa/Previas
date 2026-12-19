@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fotógrafa Rosangela Rocha | Ensaios de bebê, smash the cake e família em São Paulo</title>
+<meta name="description" content="Ensaios de bebê, smash the cake, crianças e família com cenários temáticos na Freguesia do Ó, São Paulo.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Fotógrafa Rosangela Rocha">
+<meta property="og:description" content="Ensaios de bebê, smash the cake e família com cenários cheios de detalhes, na Freguesia do Ó.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=1200&q=75">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2b44; --ink-soft:#4b5870; --paper:#f5f9fc; --white:#fff;
+  --sky:#bfe6ee; --sun:#ffd66b; --coral:#ef6f6c; --coral-dark:#d4524f; --mint:#d6efe3;
+  --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+
+.preview-bar{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:20;background:rgba(245,249,252,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(29,43,68,.08)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.1}
+.brand b{font-family:'Fraunces',serif;font-size:21px}
+.brand small{font-size:13px;color:var(--ink-soft)}
+.nav{display:flex;gap:26px}
+.nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--ink-soft)}
+.nav a:hover{color:var(--coral-dark)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600;padding:13px 24px;border-radius:999px;transition:background .2s,transform .2s;border:0;cursor:pointer;font-size:16px}
+.btn:hover{background:var(--coral-dark)}
+.btn svg{width:20px;height:20px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* hero */
+.hero{padding:56px 0 72px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,62px)}
+.hero p.lead{font-size:19px;color:var(--ink-soft);margin:22px 0 30px;max-width:30em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.proof{display:flex;gap:30px;margin-top:38px}
+.proof div{font-size:14px;color:var(--ink-soft);line-height:1.3}
+.proof strong{display:block;font-family:'Fraunces',serif;font-size:30px;color:var(--ink)}
+.collage{position:relative;height:540px}
+.collage img{position:absolute;object-fit:cover;border-radius:var(--radius);box-shadow:0 18px 40px rgba(29,43,68,.16)}
+.collage .a{width:62%;height:70%;top:0;right:0;border-radius:200px 200px var(--radius) var(--radius)}
+.collage .b{width:46%;height:42%;bottom:0;left:0;border:8px solid var(--paper)}
+.collage .c{width:36%;height:30%;bottom:8%;right:4%;border:8px solid var(--paper)}
+.collage .sun{position:absolute;width:120px;height:120px;border-radius:50%;background:var(--sun);left:6%;top:6%;z-index:-1}
+
+/* sections */
+section{padding:84px 0}
+.sec-head{max-width:640px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(30px,4vw,44px)}
+.sec-head p{color:var(--ink-soft);margin-top:14px}
+
+/* serviços */
+.servicos{background:var(--white)}
+.srv{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.srv article{display:flex;flex-direction:column}
+.srv img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius)}
+.srv article:nth-child(even) img{border-radius:120px 120px var(--radius) var(--radius)}
+.srv h3{font-size:22px;margin:18px 0 6px}
+.srv p{color:var(--ink-soft);font-size:15.5px}
+
+/* galeria */
+.galeria{background:var(--sky)}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:14px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.mosaic .m1{grid-column:span 2;grid-row:span 3}
+.mosaic .m2{grid-column:span 2;grid-row:span 2}
+.mosaic .m3{grid-column:span 2;grid-row:span 2}
+.mosaic .m4{grid-column:span 2;grid-row:span 1}
+.mosaic .m5{grid-column:span 2;grid-row:span 2}
+.mosaic .m6{grid-column:span 2;grid-row:span 1}
+.nota{font-size:14px;color:var(--ink-soft);margin-top:18px}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:p}
+.passos li{list-style:none;background:var(--white);border-radius:var(--radius);padding:30px;counter-increment:p;box-shadow:0 8px 24px rgba(29,43,68,.06)}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--sun);font-family:'Fraunces',serif;font-weight:700;font-size:20px;margin-bottom:18px}
+.passos h3{font-size:21px;margin-bottom:8px}
+.passos p{color:var(--ink-soft);font-size:15.5px}
+
+/* sobre */
+.sobre{background:var(--mint)}
+.sobre .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.sobre img{width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:var(--radius)}
+.sobre h2{font-size:clamp(30px,4vw,44px);margin-bottom:18px}
+.sobre p{color:var(--ink-soft);margin-bottom:14px}
+
+/* contato */
+.contato .box{background:var(--ink);color:#fff;border-radius:34px;padding:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contato h2{font-size:clamp(30px,4vw,44px)}
+.contato p{color:#c9d3e6;margin-top:12px}
+.contato .info{font-size:16px;line-height:1.7}
+.contato .info b{display:block;color:var(--sun);font-family:'Fraunces',serif;font-size:18px;margin-top:14px}
+.contato .info b:first-child{margin-top:0}
+.contato .btn{margin-top:26px}
+
+footer{padding:34px 0 90px;font-size:14px;color:var(--ink-soft);text-align:center}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:none;width:60px;height:60px;border-radius:50%;background:#25a35a;color:#fff;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.fab svg{width:30px;height:30px}
+
+@media (max-width:900px){
+  .nav{display:none}
+  .hero .wrap,.sobre .wrap,.contato .box{grid-template-columns:1fr}
+  .collage{height:420px;order:-1}
+  .srv{grid-template-columns:repeat(2,1fr)}
+  .passos{grid-template-columns:1fr}
+  .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}
+  .mosaic .m1,.mosaic .m2,.mosaic .m3,.mosaic .m4,.mosaic .m5,.mosaic .m6{grid-column:span 1;grid-row:span 2}
+  .contato .box{padding:34px 26px}
+  .fab{display:grid}
+  section{padding:60px 0}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero .collage img{animation:rise .9s ease both}
+  .hero .collage .b{animation-delay:.15s}.hero .collage .c{animation-delay:.3s}
+  @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+<div class="preview-bar">Prévia de demonstração feita para Fotógrafa Rosangela Rocha por Gustavo Brito. Fotos ilustrativas, serão trocadas pelas suas; textos podem ser ajustados.</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><b>Rosangela Rocha</b><small>Fotógrafa, Freguesia do Ó</small></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#ensaios">Ensaios</a><a href="#galeria">Galeria</a><a href="#como">Como funciona</a><a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5511981401474?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20ensaios." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Agendar</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Fotos que guardam cada fase do seu bebê.</h1>
+      <p class="lead">Ensaios de bebê, smash the cake e família, com cenários cheios de detalhes e muita paciência para arrancar as melhores risadas.</p>
+      <div class="ctas">
+        <a class="btn" href="https://wa.me/5511981401474?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20ensaio." target="_blank" rel="noopener">Agendar meu ensaio</a>
+        <a class="btn ghost" href="#galeria">Ver galeria</a>
+      </div>
+      <div class="proof">
+        <div><strong>4,9</strong>nota no Google</div>
+        <div><strong>33</strong>avaliações de clientes</div>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="true">
+      <span class="sun"></span>
+      <img class="a" src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=75" alt="">
+      <img class="b" src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=600&q=75" alt="">
+      <img class="c" src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?auto=format&fit=crop&w=500&q=75" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="servicos" id="ensaios">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Escolha o ensaio da sua fase</h2>
+      <p>Cada ensaio tem cenário, cores e adereços pensados para o momento que você quer guardar.</p>
+    </div>
+    <div class="srv">
+      <article>
+        <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=600&q=75" alt="Bebê dormindo" loading="lazy">
+        <h3>Bebê e newborn</h3>
+        <p>Os primeiros meses registrados com calma, delicadeza e cuidado.</p>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=600&q=75" alt="Bebê em ensaio temático" loading="lazy">
+        <h3>Smash the cake</h3>
+        <p>Bolo, bagunça e diversão para comemorar o primeiro aninho.</p>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=600&q=75" alt="Mãe com os filhos no sofá" loading="lazy">
+        <h3>Família e crianças</h3>
+        <p>Todo mundo junto, naturalmente, do jeito que vocês são.</p>
+      </article>
+      <article>
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=75" alt="Criança com câmera de brinquedo" loading="lazy">
+        <h3>Ensaios temáticos</h3>
+        <p>Cenários de Natal e de outras datas especiais, com muitos detalhes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="galeria" id="galeria">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Um pouco do trabalho</h2>
+      <p>Cores vivas, sorrisos de verdade e fotos nítidas, bem tratadas e prontas para imprimir e compartilhar.</p>
+    </div>
+    <div class="mosaic">
+      <img class="m1" src="https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?auto=format&fit=crop&w=700&q=75" alt="Irmãos sorrindo" loading="lazy">
+      <img class="m2" src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=700&q=75" alt="Menino rindo" loading="lazy">
+      <img class="m3" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=700&q=75" alt="Família ao pôr do sol" loading="lazy">
+      <img class="m4" src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?auto=format&fit=crop&w=700&q=75" alt="Bebê de olhos azuis" loading="lazy">
+      <img class="m5" src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=700&q=75" alt="Mãe e filhos" loading="lazy">
+      <img class="m6" src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=75" alt="Criança fotografando" loading="lazy">
+    </div>
+    <p class="nota">Fotos ilustrativas da prévia. No site final entram os seus ensaios.</p>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Como funciona</h2>
+      <p>Do primeiro contato ao dia do ensaio, tudo combinado direto com a Rosangela.</p>
+    </div>
+    <ol class="passos">
+      <li><h3>Chame no WhatsApp</h3><p>Conte a idade do bebê ou o tipo de ensaio que você imagina.</p></li>
+      <li><h3>Escolha cenário e data</h3><p>Veja as opções de cenários e combine o melhor dia para a sua família.</p></li>
+      <li><h3>Venha fazer o ensaio</h3><p>No estúdio, com tempo e paciência para o seu pequeno ficar à vontade.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sobre">
+  <div class="wrap">
+    <img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=700&q=75" alt="Criança em ensaio fotográfico" loading="lazy">
+    <div>
+      <h2>Paciência para os pequenos, cuidado em cada detalhe.</h2>
+      <p>Quem já fez ensaio com a Rosangela fala da simpatia, da atenção e de como ela consegue arrancar as melhores risadas dos bebês.</p>
+      <p>Com nota 4,9 no Google, o estúdio na Freguesia do Ó recebe famílias que voltam a cada nova fase.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h2>Vamos marcar o ensaio?</h2>
+        <p>Chame no WhatsApp, conte o que você imagina e a Rosangela te apresenta as opções.</p>
+        <a class="btn" href="https://wa.me/5511981401474?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20ensaio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+      <div class="info">
+        <b>Estúdio</b>Av. Miguel Conejo, 886<br>Freguesia do Ó, São Paulo - SP
+        <b>WhatsApp</b>(11) 98140-1474
+        <b>Mapa</b><a href="https://www.google.com/maps/search/?api=1&query=Fot%C3%B3grafa+Rosangela+Rocha+Freguesia+do+%C3%93+S%C3%A3o+Paulo" target="_blank" rel="noopener" style="color:var(--sun)">Abrir no Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Fotógrafa Rosangela Rocha. Prévia criada por Gustavo Brito.</div></footer>
+
+<a class="fab" href="https://wa.me/5511981401474" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+</body>
+</html>
